@@ -1,4 +1,4 @@
-import { getSheetsClient } from '../utils/sheets'
+import { google } from 'googleapis'
 
 // Renames section codes in the `coleccion` sheet without touching tengo/repetidas
 // POST /api/migrate  body: { renames: { "OLD": "NEW" } }
@@ -9,7 +9,14 @@ export default defineEventHandler(async (event) => {
   }
 
   const config = useRuntimeConfig()
-  const sheets = getSheetsClient()
+  const auth = new google.auth.GoogleAuth({
+    credentials: {
+      client_email: config.googleServiceAccountEmail as string,
+      private_key: (config.googlePrivateKey as string).replace(/\\n/g, '\n'),
+    },
+    scopes: ['https://www.googleapis.com/auth/spreadsheets'],
+  })
+  const sheets = google.sheets({ version: 'v4', auth })
 
   // Read entire catalog sheet (id + seccion)
   const catResponse = await sheets.spreadsheets.values.get({
