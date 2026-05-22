@@ -1,5 +1,5 @@
 import type { WorldCupMatch } from '~/server/api/matches.get'
-import { SECTION_TO_TEAM } from '~/utils/sectionTeamMap'
+import { SECTION_TO_TEAM, TEAM_TO_SECTION } from '~/utils/sectionTeamMap'
 
 export { type WorldCupMatch }
 
@@ -29,12 +29,18 @@ export const useMatches = () => {
     return map
   })
 
-  // Map: section code → badge URL
+  // Map: section code → badge URL (built from actual match data via reverse lookup)
   const sectionBadgeMap = computed<Record<string, string>>(() => {
     const result: Record<string, string> = {}
-    for (const [code, teamName] of Object.entries(SECTION_TO_TEAM)) {
-      const badge = teamBadgeMap.value[teamName.toLowerCase()]
-      if (badge) result[code] = badge
+    for (const m of matches.value) {
+      if (m.strHomeTeam && m.strHomeTeamBadge) {
+        const section = TEAM_TO_SECTION[m.strHomeTeam.toLowerCase()]
+        if (section) result[section] = m.strHomeTeamBadge
+      }
+      if (m.strAwayTeam && m.strAwayTeamBadge) {
+        const section = TEAM_TO_SECTION[m.strAwayTeam.toLowerCase()]
+        if (section) result[section] = m.strAwayTeamBadge
+      }
     }
     return result
   })
