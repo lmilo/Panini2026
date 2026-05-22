@@ -1,0 +1,23 @@
+# Google Cloud service account credentials (NUNCA commitear)
+panini-2026-*.json
+*-service-account.json
+service-account*.json
+credentials.json
+*credentials*.json
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

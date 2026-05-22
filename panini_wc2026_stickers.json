@@ -1,0 +1,4897 @@
+[
+ {
+  "id": "00",
+  "seccion": "Introduccion",
+  "descripcion": "Panini Logo FOIL"
+ },
+ {
+  "id": "FWC1",
+  "seccion": "Introduccion",
+  "descripcion": "Official Emblem FOIL"
+ },
+ {
+  "id": "FWC2",
+  "seccion": "Introduccion",
+  "descripcion": "Official Emblem FOIL"
+ },
+ {
+  "id": "FWC3",
+  "seccion": "Introduccion",
+  "descripcion": "Official Mascots FOIL"
+ },
+ {
+  "id": "FWC4",
+  "seccion": "Introduccion",
+  "descripcion": "Official Slogan FOIL"
+ },
+ {
+  "id": "FWC5",
+  "seccion": "Introduccion",
+  "descripcion": "Official Ball FOIL"
+ },
+ {
+  "id": "FWC6",
+  "seccion": "Introduccion",
+  "descripcion": "Canada - Host Countries & Cities FOIL"
+ },
+ {
+  "id": "FWC7",
+  "seccion": "Introduccion",
+  "descripcion": "Mexico - Host Countries & Cities FOIL"
+ },
+ {
+  "id": "FWC8",
+  "seccion": "Introduccion",
+  "descripcion": "USA - Host Countries & Cities FOIL"
+ },
+ {
+  "id": "MEX1",
+  "seccion": "MEX",
+  "descripcion": "Team Logo - Mexico FOIL"
+ },
+ {
+  "id": "MEX2",
+  "seccion": "MEX",
+  "descripcion": "Luis Malagón - Mexico"
+ },
+ {
+  "id": "MEX3",
+  "seccion": "MEX",
+  "descripcion": "Johan Vasquez - Mexico"
+ },
+ {
+  "id": "MEX4",
+  "seccion": "MEX",
+  "descripcion": "Jorge Sánchez - Mexico"
+ },
+ {
+  "id": "MEX5",
+  "seccion": "MEX",
+  "descripcion": "Cesar Montes - Mexico"
+ },
+ {
+  "id": "MEX6",
+  "seccion": "MEX",
+  "descripcion": "Jesus Gallardo - Mexico"
+ },
+ {
+  "id": "MEX7",
+  "seccion": "MEX",
+  "descripcion": "Israel Reyes - Mexico"
+ },
+ {
+  "id": "MEX8",
+  "seccion": "MEX",
+  "descripcion": "Diego Lainez - Mexico"
+ },
+ {
+  "id": "MEX9",
+  "seccion": "MEX",
+  "descripcion": "Carlos Rodriguez - Mexico"
+ },
+ {
+  "id": "MEX10",
+  "seccion": "MEX",
+  "descripcion": "Edson Alvarez - Mexico"
+ },
+ {
+  "id": "MEX11",
+  "seccion": "MEX",
+  "descripcion": "Orbelin Pineda - Mexico"
+ },
+ {
+  "id": "MEX12",
+  "seccion": "MEX",
+  "descripcion": "Marcel Ruiz - Mexico"
+ },
+ {
+  "id": "MEX13",
+  "seccion": "MEX",
+  "descripcion": "Team Photo - Mexico"
+ },
+ {
+  "id": "MEX14",
+  "seccion": "MEX",
+  "descripcion": "Érick Sánchez - Mexico"
+ },
+ {
+  "id": "MEX15",
+  "seccion": "MEX",
+  "descripcion": "Hirving Lozano - Mexico"
+ },
+ {
+  "id": "MEX16",
+  "seccion": "MEX",
+  "descripcion": "Santiago Giménez - Mexico"
+ },
+ {
+  "id": "MEX17",
+  "seccion": "MEX",
+  "descripcion": "Raúl Jiménez - Mexico"
+ },
+ {
+  "id": "MEX18",
+  "seccion": "MEX",
+  "descripcion": "Alexis Vega - Mexico"
+ },
+ {
+  "id": "MEX19",
+  "seccion": "MEX",
+  "descripcion": "Roberto Alvarado - Mexico"
+ },
+ {
+  "id": "MEX20",
+  "seccion": "MEX",
+  "descripcion": "Cesar Huerta - Mexico"
+ },
+ {
+  "id": "RSA1",
+  "seccion": "RSA",
+  "descripcion": "Team Logo - South Africa FOIL"
+ },
+ {
+  "id": "RSA2",
+  "seccion": "RSA",
+  "descripcion": "Ronwen Williams - South Africa"
+ },
+ {
+  "id": "RSA3",
+  "seccion": "RSA",
+  "descripcion": "Sipho Chaine - South Africa"
+ },
+ {
+  "id": "RSA4",
+  "seccion": "RSA",
+  "descripcion": "Aubrey Modiba - South Africa"
+ },
+ {
+  "id": "RSA5",
+  "seccion": "RSA",
+  "descripcion": "Samukele Kabini - South Africa"
+ },
+ {
+  "id": "RSA6",
+  "seccion": "RSA",
+  "descripcion": "Mbekezeli Mbokazi - South Africa"
+ },
+ {
+  "id": "RSA7",
+  "seccion": "RSA",
+  "descripcion": "Khulumani Ndamane - South Africa"
+ },
+ {
+  "id": "RSA8",
+  "seccion": "RSA",
+  "descripcion": "Siyabonga Ngezana - South Africa"
+ },
+ {
+  "id": "RSA9",
+  "seccion": "RSA",
+  "descripcion": "Khuliso Mudau - South Africa"
+ },
+ {
+  "id": "RSA10",
+  "seccion": "RSA",
+  "descripcion": "Nkosinathi Sibisi - South Africa"
+ },
+ {
+  "id": "RSA11",
+  "seccion": "RSA",
+  "descripcion": "Teboho Mokoena - South Africa"
+ },
+ {
+  "id": "RSA12",
+  "seccion": "RSA",
+  "descripcion": "Thalente Mbatha - South Africa"
+ },
+ {
+  "id": "RSA13",
+  "seccion": "RSA",
+  "descripcion": "Team Photo - South Africa"
+ },
+ {
+  "id": "RSA14",
+  "seccion": "RSA",
+  "descripcion": "Bathasi Aubaas - South Africa"
+ },
+ {
+  "id": "RSA15",
+  "seccion": "RSA",
+  "descripcion": "Yaya Sithole - South Africa"
+ },
+ {
+  "id": "RSA16",
+  "seccion": "RSA",
+  "descripcion": "Sipho Mbule - South Africa"
+ },
+ {
+  "id": "RSA17",
+  "seccion": "RSA",
+  "descripcion": "Lyle Foster - South Africa"
+ },
+ {
+  "id": "RSA18",
+  "seccion": "RSA",
+  "descripcion": "Iqraam Rayners - South Africa"
+ },
+ {
+  "id": "RSA19",
+  "seccion": "RSA",
+  "descripcion": "Mohau Nkota - South Africa"
+ },
+ {
+  "id": "RSA20",
+  "seccion": "RSA",
+  "descripcion": "Oswin Appollis - South Africa"
+ },
+ {
+  "id": "KOR1",
+  "seccion": "KOR",
+  "descripcion": "Team Logo - South Korea FOIL"
+ },
+ {
+  "id": "KOR2",
+  "seccion": "KOR",
+  "descripcion": "Hyeon-woo Jo - South Korea"
+ },
+ {
+  "id": "KOR3",
+  "seccion": "KOR",
+  "descripcion": "Seung-Gyu Kim - South Korea"
+ },
+ {
+  "id": "KOR4",
+  "seccion": "KOR",
+  "descripcion": "Min-jae Kim - South Korea"
+ },
+ {
+  "id": "KOR5",
+  "seccion": "KOR",
+  "descripcion": "Yu-min Cho - South Korea"
+ },
+ {
+  "id": "KOR6",
+  "seccion": "KOR",
+  "descripcion": "Young-woo Seol - South Korea"
+ },
+ {
+  "id": "KOR7",
+  "seccion": "KOR",
+  "descripcion": "Han-beom Lee - South Korea"
+ },
+ {
+  "id": "KOR8",
+  "seccion": "KOR",
+  "descripcion": "Tae-seok Lee - South Korea"
+ },
+ {
+  "id": "KOR9",
+  "seccion": "KOR",
+  "descripcion": "Myung-jae Lee - South Korea"
+ },
+ {
+  "id": "KOR10",
+  "seccion": "KOR",
+  "descripcion": "Jae-sung Lee - South Korea"
+ },
+ {
+  "id": "KOR11",
+  "seccion": "KOR",
+  "descripcion": "In-beom Hwang - South Korea"
+ },
+ {
+  "id": "KOR12",
+  "seccion": "KOR",
+  "descripcion": "Kang-in Lee - South Korea"
+ },
+ {
+  "id": "KOR13",
+  "seccion": "KOR",
+  "descripcion": "Team Photo - South Korea"
+ },
+ {
+  "id": "KOR14",
+  "seccion": "KOR",
+  "descripcion": "Seung-ho Paik - South Korea"
+ },
+ {
+  "id": "KOR15",
+  "seccion": "KOR",
+  "descripcion": "Jens Castrop - South Korea"
+ },
+ {
+  "id": "KOR16",
+  "seccion": "KOR",
+  "descripcion": "Dongg-yeong Lee - South Korea"
+ },
+ {
+  "id": "KOR17",
+  "seccion": "KOR",
+  "descripcion": "Gue-sung Cho - South Korea"
+ },
+ {
+  "id": "KOR18",
+  "seccion": "KOR",
+  "descripcion": "Heung-min Son - South Korea"
+ },
+ {
+  "id": "KOR19",
+  "seccion": "KOR",
+  "descripcion": "Hee-chan Hwang - South Korea"
+ },
+ {
+  "id": "KOR20",
+  "seccion": "KOR",
+  "descripcion": "Hyeon-Gyu Oh - South Korea"
+ },
+ {
+  "id": "CZE1",
+  "seccion": "CZE",
+  "descripcion": "Team Logo - Czechia FOIL"
+ },
+ {
+  "id": "CZE2",
+  "seccion": "CZE",
+  "descripcion": "Matej Kovar - Czechia"
+ },
+ {
+  "id": "CZE3",
+  "seccion": "CZE",
+  "descripcion": "Jindrich Stanek - Czechia"
+ },
+ {
+  "id": "CZE4",
+  "seccion": "CZE",
+  "descripcion": "Ladislav Krejci - Czechia"
+ },
+ {
+  "id": "CZE5",
+  "seccion": "CZE",
+  "descripcion": "Vladimir Coufal - Czechia"
+ },
+ {
+  "id": "CZE6",
+  "seccion": "CZE",
+  "descripcion": "Jaroslav Zeleny - Czechia"
+ },
+ {
+  "id": "CZE7",
+  "seccion": "CZE",
+  "descripcion": "Tomas Holes - Czechia"
+ },
+ {
+  "id": "CZE8",
+  "seccion": "CZE",
+  "descripcion": "David Zima - Czechia"
+ },
+ {
+  "id": "CZE9",
+  "seccion": "CZE",
+  "descripcion": "Michal Sadilek - Czechia"
+ },
+ {
+  "id": "CZE10",
+  "seccion": "CZE",
+  "descripcion": "Lukas Provod - Czechia"
+ },
+ {
+  "id": "CZE11",
+  "seccion": "CZE",
+  "descripcion": "Lukas Cerv - Czechia"
+ },
+ {
+  "id": "CZE12",
+  "seccion": "CZE",
+  "descripcion": "Tomas Soucek - Czechia"
+ },
+ {
+  "id": "CZE13",
+  "seccion": "CZE",
+  "descripcion": "Team Photo - Czechia"
+ },
+ {
+  "id": "CZE14",
+  "seccion": "CZE",
+  "descripcion": "Pavel Sulc - Czechia"
+ },
+ {
+  "id": "CZE15",
+  "seccion": "CZE",
+  "descripcion": "Matej Vydra - Czechia"
+ },
+ {
+  "id": "CZE16",
+  "seccion": "CZE",
+  "descripcion": "Vasil Kusej - Czechia"
+ },
+ {
+  "id": "CZE17",
+  "seccion": "CZE",
+  "descripcion": "Tomas Chory - Czechia"
+ },
+ {
+  "id": "CZE18",
+  "seccion": "CZE",
+  "descripcion": "Vaclav Cerny - Czechia"
+ },
+ {
+  "id": "CZE19",
+  "seccion": "CZE",
+  "descripcion": "Adam Hlozek - Czechia"
+ },
+ {
+  "id": "CZE20",
+  "seccion": "CZE",
+  "descripcion": "Patrik Schick - Czechia"
+ },
+ {
+  "id": "CAN1",
+  "seccion": "CAN",
+  "descripcion": "Team Logo - Canada FOIL"
+ },
+ {
+  "id": "CAN2",
+  "seccion": "CAN",
+  "descripcion": "Dayne St.Clair - Canada"
+ },
+ {
+  "id": "CAN3",
+  "seccion": "CAN",
+  "descripcion": "Alphonso Davies - Canada"
+ },
+ {
+  "id": "CAN4",
+  "seccion": "CAN",
+  "descripcion": "Alistair Johnston - Canada"
+ },
+ {
+  "id": "CAN5",
+  "seccion": "CAN",
+  "descripcion": "Samuel Adekugbe - Canada"
+ },
+ {
+  "id": "CAN6",
+  "seccion": "CAN",
+  "descripcion": "Riche Larvea - Canada"
+ },
+ {
+  "id": "CAN7",
+  "seccion": "CAN",
+  "descripcion": "Derek Cornelius - Canada"
+ },
+ {
+  "id": "CAN8",
+  "seccion": "CAN",
+  "descripcion": "Moïse Bombito - Canada"
+ },
+ {
+  "id": "CAN9",
+  "seccion": "CAN",
+  "descripcion": "Kamal Miller - Canada"
+ },
+ {
+  "id": "CAN10",
+  "seccion": "CAN",
+  "descripcion": "Stephen Eustáquio - Canada"
+ },
+ {
+  "id": "CAN11",
+  "seccion": "CAN",
+  "descripcion": "Ismaël Koné - Canada"
+ },
+ {
+  "id": "CAN12",
+  "seccion": "CAN",
+  "descripcion": "Jonathan Osorio - Canada"
+ },
+ {
+  "id": "CAN13",
+  "seccion": "CAN",
+  "descripcion": "Team Photo - Canada"
+ },
+ {
+  "id": "CAN14",
+  "seccion": "CAN",
+  "descripcion": "Jacob Shaffelburg - Canada"
+ },
+ {
+  "id": "CAN15",
+  "seccion": "CAN",
+  "descripcion": "Mathieu Choinière - Canada"
+ },
+ {
+  "id": "CAN16",
+  "seccion": "CAN",
+  "descripcion": "Niko Sigur - Canada"
+ },
+ {
+  "id": "CAN17",
+  "seccion": "CAN",
+  "descripcion": "Tajon Buchanan - Canada"
+ },
+ {
+  "id": "CAN18",
+  "seccion": "CAN",
+  "descripcion": "Liam Millar - Canada"
+ },
+ {
+  "id": "CAN19",
+  "seccion": "CAN",
+  "descripcion": "Cyle Larin - Canada"
+ },
+ {
+  "id": "CAN20",
+  "seccion": "CAN",
+  "descripcion": "Jonathan David - Canada"
+ },
+ {
+  "id": "BIH1",
+  "seccion": "BIH",
+  "descripcion": "Team Logo - Bosnia and Herzegovina FOIL"
+ },
+ {
+  "id": "BIH2",
+  "seccion": "BIH",
+  "descripcion": "Nikola Vasilj - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH3",
+  "seccion": "BIH",
+  "descripcion": "Amer Dedic - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH4",
+  "seccion": "BIH",
+  "descripcion": "Sead Kolasinac - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH5",
+  "seccion": "BIH",
+  "descripcion": "Tarik Muharemovic - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH6",
+  "seccion": "BIH",
+  "descripcion": "Nihad Mujakic - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH7",
+  "seccion": "BIH",
+  "descripcion": "Nikola Katic - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH8",
+  "seccion": "BIH",
+  "descripcion": "Amir Hadziahmetovic - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH9",
+  "seccion": "BIH",
+  "descripcion": "Benjamin Tahirovic - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH10",
+  "seccion": "BIH",
+  "descripcion": "Armin Gigovic - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH11",
+  "seccion": "BIH",
+  "descripcion": "Ivan Sunjic - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH12",
+  "seccion": "BIH",
+  "descripcion": "Ivan Basic - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH13",
+  "seccion": "BIH",
+  "descripcion": "Team Photo - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH14",
+  "seccion": "BIH",
+  "descripcion": "Dzenis Burnic - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH15",
+  "seccion": "BIH",
+  "descripcion": "Esmir Bajraktarevic - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH16",
+  "seccion": "BIH",
+  "descripcion": "Amar Memic - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH17",
+  "seccion": "BIH",
+  "descripcion": "Ermedin Demirovic - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH18",
+  "seccion": "BIH",
+  "descripcion": "Edin Dzeko - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH19",
+  "seccion": "BIH",
+  "descripcion": "Samed Bazdar - Bosnia and Herzegovina"
+ },
+ {
+  "id": "BIH20",
+  "seccion": "BIH",
+  "descripcion": "Haris Tabakovic - Bosnia and Herzegovina"
+ },
+ {
+  "id": "QAT1",
+  "seccion": "QAT",
+  "descripcion": "Team Logo - Qatar FOIL"
+ },
+ {
+  "id": "QAT2",
+  "seccion": "QAT",
+  "descripcion": "Meshaal Barsham - Qatar"
+ },
+ {
+  "id": "QAT3",
+  "seccion": "QAT",
+  "descripcion": "Sultan Albrake - Qatar"
+ },
+ {
+  "id": "QAT4",
+  "seccion": "QAT",
+  "descripcion": "Lucas Mendes - Qatar"
+ },
+ {
+  "id": "QAT5",
+  "seccion": "QAT",
+  "descripcion": "Homam Ahmed - Qatar"
+ },
+ {
+  "id": "QAT6",
+  "seccion": "QAT",
+  "descripcion": "Boualem Khoukhi - Qatar"
+ },
+ {
+  "id": "QAT7",
+  "seccion": "QAT",
+  "descripcion": "Pedro Miguel - Qatar"
+ },
+ {
+  "id": "QAT8",
+  "seccion": "QAT",
+  "descripcion": "Tarek Salman - Qatar"
+ },
+ {
+  "id": "QAT9",
+  "seccion": "QAT",
+  "descripcion": "Mohamed Al-Mannai - Qatar"
+ },
+ {
+  "id": "QAT10",
+  "seccion": "QAT",
+  "descripcion": "Karim Boudiaf - Qatar"
+ },
+ {
+  "id": "QAT11",
+  "seccion": "QAT",
+  "descripcion": "Assim Madibo - Qatar"
+ },
+ {
+  "id": "QAT12",
+  "seccion": "QAT",
+  "descripcion": "Ahmed Fatehi - Qatar"
+ },
+ {
+  "id": "QAT13",
+  "seccion": "QAT",
+  "descripcion": "Team Photo - Qatar"
+ },
+ {
+  "id": "QAT14",
+  "seccion": "QAT",
+  "descripcion": "Mohammed Waad - Qatar"
+ },
+ {
+  "id": "QAT15",
+  "seccion": "QAT",
+  "descripcion": "Abdulaziz Hatem - Qatar"
+ },
+ {
+  "id": "QAT16",
+  "seccion": "QAT",
+  "descripcion": "Hassan Al-Haydos - Qatar"
+ },
+ {
+  "id": "QAT17",
+  "seccion": "QAT",
+  "descripcion": "Edmilson Junior - Qatar"
+ },
+ {
+  "id": "QAT18",
+  "seccion": "QAT",
+  "descripcion": "Akram Hassan Afif - Qatar"
+ },
+ {
+  "id": "QAT19",
+  "seccion": "QAT",
+  "descripcion": "Ahmed Al Ganehi - Qatar"
+ },
+ {
+  "id": "QAT20",
+  "seccion": "QAT",
+  "descripcion": "Almoez Ali - Qatar"
+ },
+ {
+  "id": "SUI1",
+  "seccion": "SUI",
+  "descripcion": "Team Logo - Switzerland FOIL"
+ },
+ {
+  "id": "SUI2",
+  "seccion": "SUI",
+  "descripcion": "Gregor Kobel - Switzerland"
+ },
+ {
+  "id": "SUI3",
+  "seccion": "SUI",
+  "descripcion": "Yvon Mvogo - Switzerland"
+ },
+ {
+  "id": "SUI4",
+  "seccion": "SUI",
+  "descripcion": "Manuel Akanji - Switzerland"
+ },
+ {
+  "id": "SUI5",
+  "seccion": "SUI",
+  "descripcion": "Ricardo Rodriguez - Switzerland"
+ },
+ {
+  "id": "SUI6",
+  "seccion": "SUI",
+  "descripcion": "Nico Elvedi - Switzerland"
+ },
+ {
+  "id": "SUI7",
+  "seccion": "SUI",
+  "descripcion": "Aurèle Amenda - Switzerland"
+ },
+ {
+  "id": "SUI8",
+  "seccion": "SUI",
+  "descripcion": "Silvan Widmer - Switzerland"
+ },
+ {
+  "id": "SWI9",
+  "seccion": "SUI",
+  "descripcion": "Granit Xhaka - Switzerland"
+ },
+ {
+  "id": "SUI10",
+  "seccion": "SUI",
+  "descripcion": "Denis Zakaria - Switzerland"
+ },
+ {
+  "id": "SUI11",
+  "seccion": "SUI",
+  "descripcion": "Remo Freuler - Switzerland"
+ },
+ {
+  "id": "SUI12",
+  "seccion": "SUI",
+  "descripcion": "Fabian Rieder - Switzerland"
+ },
+ {
+  "id": "SUI13",
+  "seccion": "SUI",
+  "descripcion": "Team Photo - Switzerland"
+ },
+ {
+  "id": "SUI14",
+  "seccion": "SUI",
+  "descripcion": "Ardon Jashari - Switzerland"
+ },
+ {
+  "id": "SUI15",
+  "seccion": "SUI",
+  "descripcion": "Johan Manzambi - Switzerland"
+ },
+ {
+  "id": "SUI16",
+  "seccion": "SUI",
+  "descripcion": "Michel Aebischer - Switzerland"
+ },
+ {
+  "id": "SUI17",
+  "seccion": "SUI",
+  "descripcion": "Breel Embolo - Switzerland"
+ },
+ {
+  "id": "SUI18",
+  "seccion": "SUI",
+  "descripcion": "Ruben Vargas - Switzerland"
+ },
+ {
+  "id": "SUI19",
+  "seccion": "SUI",
+  "descripcion": "Dan Ndoye - Switzerland"
+ },
+ {
+  "id": "SWI20",
+  "seccion": "SUI",
+  "descripcion": "Zeki Amdouni - Switzerland"
+ },
+ {
+  "id": "BRA1",
+  "seccion": "BRA",
+  "descripcion": "Team Logo - Brazil FOIL"
+ },
+ {
+  "id": "BRA2",
+  "seccion": "BRA",
+  "descripcion": "Alisson - Brazil"
+ },
+ {
+  "id": "BRA3",
+  "seccion": "BRA",
+  "descripcion": "Bento - Brazil"
+ },
+ {
+  "id": "BRA4",
+  "seccion": "BRA",
+  "descripcion": "Marquinhos - Brazil"
+ },
+ {
+  "id": "BRA5",
+  "seccion": "BRA",
+  "descripcion": "Éder Militão - Brazil"
+ },
+ {
+  "id": "BRA6",
+  "seccion": "BRA",
+  "descripcion": "Gabriel Magalhães - Brazil"
+ },
+ {
+  "id": "BRA7",
+  "seccion": "BRA",
+  "descripcion": "Danilo - Brazil"
+ },
+ {
+  "id": "BRA8",
+  "seccion": "BRA",
+  "descripcion": "Wesley - Brazil"
+ },
+ {
+  "id": "BRA9",
+  "seccion": "BRA",
+  "descripcion": "Lucas Paquetá - Brazil"
+ },
+ {
+  "id": "BRA10",
+  "seccion": "BRA",
+  "descripcion": "Casemiro - Brazil"
+ },
+ {
+  "id": "BRA11",
+  "seccion": "BRA",
+  "descripcion": "Bruno Guimarães - Brazil"
+ },
+ {
+  "id": "BRA12",
+  "seccion": "BRA",
+  "descripcion": "Luiz Henrique - Brazil"
+ },
+ {
+  "id": "BRA13",
+  "seccion": "BRA",
+  "descripcion": "Team Photo - Brazil"
+ },
+ {
+  "id": "BRA14",
+  "seccion": "BRA",
+  "descripcion": "Vinicius Júnior - Brazil"
+ },
+ {
+  "id": "BRA15",
+  "seccion": "BRA",
+  "descripcion": "Rodrygo - Brazil"
+ },
+ {
+  "id": "BRA16",
+  "seccion": "BRA",
+  "descripcion": "João Pedro - Brazil"
+ },
+ {
+  "id": "BRA17",
+  "seccion": "BRA",
+  "descripcion": "Matheus Cunha - Brazil"
+ },
+ {
+  "id": "BRA18",
+  "seccion": "BRA",
+  "descripcion": "Gabriel Martinelli - Brazil"
+ },
+ {
+  "id": "BRA19",
+  "seccion": "BRA",
+  "descripcion": "Raphinha - Brazil"
+ },
+ {
+  "id": "BRA20",
+  "seccion": "BRA",
+  "descripcion": "Estévão - Brazil"
+ },
+ {
+  "id": "MAR1",
+  "seccion": "MAR",
+  "descripcion": "Team Logo - Morocco FOIL"
+ },
+ {
+  "id": "MAR2",
+  "seccion": "MAR",
+  "descripcion": "Yassine Bounou - Morocco"
+ },
+ {
+  "id": "MAR3",
+  "seccion": "MAR",
+  "descripcion": "Munir El Kajoui - Morocco"
+ },
+ {
+  "id": "MAR4",
+  "seccion": "MAR",
+  "descripcion": "Achraf Hakimi - Morocco"
+ },
+ {
+  "id": "MAR5",
+  "seccion": "MAR",
+  "descripcion": "Noussair Mazraoui - Morocco"
+ },
+ {
+  "id": "MAR6",
+  "seccion": "MAR",
+  "descripcion": "Nayef Aguerd - Morocco"
+ },
+ {
+  "id": "MAR7",
+  "seccion": "MAR",
+  "descripcion": "Roman Saiss - Morocco"
+ },
+ {
+  "id": "MAR8",
+  "seccion": "MAR",
+  "descripcion": "Jawad El Yamio - Morocco"
+ },
+ {
+  "id": "MAR9",
+  "seccion": "MAR",
+  "descripcion": "Adam Masina - Morocco"
+ },
+ {
+  "id": "MAR10",
+  "seccion": "MAR",
+  "descripcion": "Sofyan Amrabat - Morocco"
+ },
+ {
+  "id": "MAR11",
+  "seccion": "MAR",
+  "descripcion": "Azzedine Ounahi - Morocco"
+ },
+ {
+  "id": "MAR12",
+  "seccion": "MAR",
+  "descripcion": "Eliesse Ben Seghir - Morocco"
+ },
+ {
+  "id": "MAR13",
+  "seccion": "MAR",
+  "descripcion": "Team Photo - Morocco"
+ },
+ {
+  "id": "MAR14",
+  "seccion": "MAR",
+  "descripcion": "Bilal El Khannouss - Morocco"
+ },
+ {
+  "id": "MAR15",
+  "seccion": "MAR",
+  "descripcion": "Ismael Saibari - Morocco"
+ },
+ {
+  "id": "MAR16",
+  "seccion": "MAR",
+  "descripcion": "Youssef En-Nesyri - Morocco"
+ },
+ {
+  "id": "MAR17",
+  "seccion": "MAR",
+  "descripcion": "Abde Ezzalzouli - Morocco"
+ },
+ {
+  "id": "MAR18",
+  "seccion": "MAR",
+  "descripcion": "Soufiane Rahimi - Morocco"
+ },
+ {
+  "id": "MAR19",
+  "seccion": "MAR",
+  "descripcion": "Brahim Diaz - Morocco"
+ },
+ {
+  "id": "MAR20",
+  "seccion": "MAR",
+  "descripcion": "Ayoub El Kaabi - Morocco"
+ },
+ {
+  "id": "HAI1",
+  "seccion": "HAI",
+  "descripcion": "Team Logo - Haiti FOIL"
+ },
+ {
+  "id": "HAI2",
+  "seccion": "HAI",
+  "descripcion": "Johny Placide - Haiti"
+ },
+ {
+  "id": "HAI3",
+  "seccion": "HAI",
+  "descripcion": "Carlens Arcus - Haiti"
+ },
+ {
+  "id": "HAI4",
+  "seccion": "HAI",
+  "descripcion": "Martin Expérience - Haiti"
+ },
+ {
+  "id": "HAI5",
+  "seccion": "HAI",
+  "descripcion": "Jean-Kevin Duverne - Haiti"
+ },
+ {
+  "id": "HAI6",
+  "seccion": "HAI",
+  "descripcion": "Ricardo Adé - Haiti"
+ },
+ {
+  "id": "HAI7",
+  "seccion": "HAI",
+  "descripcion": "Duke Lacroix - Haiti"
+ },
+ {
+  "id": "HAI8",
+  "seccion": "HAI",
+  "descripcion": "Garven Metusala - Haiti"
+ },
+ {
+  "id": "HAI9",
+  "seccion": "HAI",
+  "descripcion": "Hannes Delcroix - Haiti"
+ },
+ {
+  "id": "HAI10",
+  "seccion": "HAI",
+  "descripcion": "Leverton Pierre - Haiti"
+ },
+ {
+  "id": "HAI11",
+  "seccion": "HAI",
+  "descripcion": "Danley Jean Jacques - Haiti"
+ },
+ {
+  "id": "HAI12",
+  "seccion": "HAI",
+  "descripcion": "Jean-Ricner Bellegarde - Haiti"
+ },
+ {
+  "id": "HAI13",
+  "seccion": "HAI",
+  "descripcion": "Team Photo - Haiti"
+ },
+ {
+  "id": "HAI14",
+  "seccion": "HAI",
+  "descripcion": "Christopher Attys - Haiti"
+ },
+ {
+  "id": "HAI15",
+  "seccion": "HAI",
+  "descripcion": "Derrick Etienne Jr - Haiti"
+ },
+ {
+  "id": "HAI16",
+  "seccion": "HAI",
+  "descripcion": "Josue Casimir - Haiti"
+ },
+ {
+  "id": "HAI17",
+  "seccion": "HAI",
+  "descripcion": "Ruben Providence - Haiti"
+ },
+ {
+  "id": "HAI18",
+  "seccion": "HAI",
+  "descripcion": "Duckens Nazon - Haiti"
+ },
+ {
+  "id": "HAI19",
+  "seccion": "HAI",
+  "descripcion": "Louicius Deedson - Haiti"
+ },
+ {
+  "id": "HAI20",
+  "seccion": "HAI",
+  "descripcion": "Frantzdy Pierrot - Haiti"
+ },
+ {
+  "id": "SCO1",
+  "seccion": "SCO",
+  "descripcion": "Team Logo - Scotland FOIL"
+ },
+ {
+  "id": "SCO2",
+  "seccion": "SCO",
+  "descripcion": "Angus Gunn - Scotland"
+ },
+ {
+  "id": "SCO3",
+  "seccion": "SCO",
+  "descripcion": "Jack Hendry - Scotland"
+ },
+ {
+  "id": "SCO4",
+  "seccion": "SCO",
+  "descripcion": "Kieran Tierney - Scotland"
+ },
+ {
+  "id": "SCO5",
+  "seccion": "SCO",
+  "descripcion": "Aaron Hickey - Scotland"
+ },
+ {
+  "id": "SCO6",
+  "seccion": "SCO",
+  "descripcion": "Andrew Robertson - Scotland"
+ },
+ {
+  "id": "SCO7",
+  "seccion": "SCO",
+  "descripcion": "Scott McKenna - Scotland"
+ },
+ {
+  "id": "SCO8",
+  "seccion": "SCO",
+  "descripcion": "John Souttar - Scotland"
+ },
+ {
+  "id": "SCO9",
+  "seccion": "SCO",
+  "descripcion": "Anthony Ralston - Scotland"
+ },
+ {
+  "id": "SCO10",
+  "seccion": "SCO",
+  "descripcion": "Grant Hanley - Scotland"
+ },
+ {
+  "id": "SCO11",
+  "seccion": "SCO",
+  "descripcion": "Scott McTominay - Scotland"
+ },
+ {
+  "id": "SCO12",
+  "seccion": "SCO",
+  "descripcion": "Billy Gilmour - Scotland"
+ },
+ {
+  "id": "SCO13",
+  "seccion": "SCO",
+  "descripcion": "Team Photo - Scotland"
+ },
+ {
+  "id": "SCO14",
+  "seccion": "SCO",
+  "descripcion": "Lewis Ferguson - Scotland"
+ },
+ {
+  "id": "SCO15",
+  "seccion": "SCO",
+  "descripcion": "Ryan Christie - Scotland"
+ },
+ {
+  "id": "SCO16",
+  "seccion": "SCO",
+  "descripcion": "Kenny McLean - Scotland"
+ },
+ {
+  "id": "SCO17",
+  "seccion": "SCO",
+  "descripcion": "John McGinn - Scotland"
+ },
+ {
+  "id": "SCO18",
+  "seccion": "SCO",
+  "descripcion": "Lyndon Dykes - Scotland"
+ },
+ {
+  "id": "SCO19",
+  "seccion": "SCO",
+  "descripcion": "Che Adams - Scotland"
+ },
+ {
+  "id": "SCO20",
+  "seccion": "SCO",
+  "descripcion": "Ben Gannon-Doak - Scotland"
+ },
+ {
+  "id": "USA1",
+  "seccion": "USA",
+  "descripcion": "Team Logo - USA FOIL"
+ },
+ {
+  "id": "USA2",
+  "seccion": "USA",
+  "descripcion": "Math Freese - USA"
+ },
+ {
+  "id": "USA3",
+  "seccion": "USA",
+  "descripcion": "Chris Richards - USA"
+ },
+ {
+  "id": "USA4",
+  "seccion": "USA",
+  "descripcion": "Tim Ream - USA"
+ },
+ {
+  "id": "USA5",
+  "seccion": "USA",
+  "descripcion": "Mark McKenzie - USA"
+ },
+ {
+  "id": "USA6",
+  "seccion": "USA",
+  "descripcion": "Alex Freeman - USA"
+ },
+ {
+  "id": "USA7",
+  "seccion": "USA",
+  "descripcion": "Antonee Robinson - USA"
+ },
+ {
+  "id": "USA8",
+  "seccion": "USA",
+  "descripcion": "Tyler Adams - USA"
+ },
+ {
+  "id": "USA9",
+  "seccion": "USA",
+  "descripcion": "Tanner Tessmann - USA"
+ },
+ {
+  "id": "USA10",
+  "seccion": "USA",
+  "descripcion": "Weston McKenny - USA"
+ },
+ {
+  "id": "USA11",
+  "seccion": "USA",
+  "descripcion": "Christian Roldan - USA"
+ },
+ {
+  "id": "USA12",
+  "seccion": "USA",
+  "descripcion": "Timothy Weah - USA"
+ },
+ {
+  "id": "USA13",
+  "seccion": "USA",
+  "descripcion": "Team Photo - USA"
+ },
+ {
+  "id": "USA14",
+  "seccion": "USA",
+  "descripcion": "Diego Luna - USA"
+ },
+ {
+  "id": "USA15",
+  "seccion": "USA",
+  "descripcion": "Malik Tillman - USA"
+ },
+ {
+  "id": "USA16",
+  "seccion": "USA",
+  "descripcion": "Christian Pulisic - USA"
+ },
+ {
+  "id": "USA17",
+  "seccion": "USA",
+  "descripcion": "Brenden Aaronson - USA"
+ },
+ {
+  "id": "USA18",
+  "seccion": "USA",
+  "descripcion": "Ricardo Pepi - USA"
+ },
+ {
+  "id": "USA19",
+  "seccion": "USA",
+  "descripcion": "Haji Wright - USA"
+ },
+ {
+  "id": "USA20",
+  "seccion": "USA",
+  "descripcion": "Folarin Balogun - USA"
+ },
+ {
+  "id": "PAR1",
+  "seccion": "PAR",
+  "descripcion": "Team Logo - Paraguay FOIL"
+ },
+ {
+  "id": "PAR2",
+  "seccion": "PAR",
+  "descripcion": "Roberto Fernandez - Paraguay"
+ },
+ {
+  "id": "PAR3",
+  "seccion": "PAR",
+  "descripcion": "Orlando Gill - Paraguay"
+ },
+ {
+  "id": "PAR4",
+  "seccion": "PAR",
+  "descripcion": "Gustavo Gomez - Paraguay"
+ },
+ {
+  "id": "PAR5",
+  "seccion": "PAR",
+  "descripcion": "Fabián Balbuena - Paraguay"
+ },
+ {
+  "id": "PAR6",
+  "seccion": "PAR",
+  "descripcion": "Juan José Cáceres - Paraguay"
+ },
+ {
+  "id": "PAR7",
+  "seccion": "PAR",
+  "descripcion": "Omar Alderete - Paraguay"
+ },
+ {
+  "id": "PAR8",
+  "seccion": "PAR",
+  "descripcion": "Junior Alonso - Paraguay"
+ },
+ {
+  "id": "PAR9",
+  "seccion": "PAR",
+  "descripcion": "Mathías Villasanti - Paraguay"
+ },
+ {
+  "id": "PAR10",
+  "seccion": "PAR",
+  "descripcion": "Diego Gomez - Paraguay"
+ },
+ {
+  "id": "PAR11",
+  "seccion": "PAR",
+  "descripcion": "Damián Bobadilla - Paraguay"
+ },
+ {
+  "id": "PAR12",
+  "seccion": "PAR",
+  "descripcion": "Andres Cubas - Paraguay"
+ },
+ {
+  "id": "PAR13",
+  "seccion": "PAR",
+  "descripcion": "Team Photo - Paraguay"
+ },
+ {
+  "id": "PAR14",
+  "seccion": "PAR",
+  "descripcion": "Matias Galarza Fonda - Paraguay"
+ },
+ {
+  "id": "PAR15",
+  "seccion": "PAR",
+  "descripcion": "Julio Enciso - Paraguay"
+ },
+ {
+  "id": "PAR16",
+  "seccion": "PAR",
+  "descripcion": "Alejandro Romero Gamarra - Paraguay"
+ },
+ {
+  "id": "PAR17",
+  "seccion": "PAR",
+  "descripcion": "Miguel Almirón - Paraguay"
+ },
+ {
+  "id": "PAR18",
+  "seccion": "PAR",
+  "descripcion": "Ramon Sosa - Paraguay"
+ },
+ {
+  "id": "PAR19",
+  "seccion": "PAR",
+  "descripcion": "Angel Romero - Paraguay"
+ },
+ {
+  "id": "PAR20",
+  "seccion": "PAR",
+  "descripcion": "Antonio Sanabria - Paraguay"
+ },
+ {
+  "id": "AUS1",
+  "seccion": "AUS",
+  "descripcion": "Team Logo - Australia FOIL"
+ },
+ {
+  "id": "AUS2",
+  "seccion": "AUS",
+  "descripcion": "Mathew Ryan - Australia"
+ },
+ {
+  "id": "AUS3",
+  "seccion": "AUS",
+  "descripcion": "Joe Gauci - Australia"
+ },
+ {
+  "id": "AUS4",
+  "seccion": "AUS",
+  "descripcion": "Harry Souttar - Australia"
+ },
+ {
+  "id": "AUS5",
+  "seccion": "AUS",
+  "descripcion": "Alessandro Circati - Australia"
+ },
+ {
+  "id": "AUS6",
+  "seccion": "AUS",
+  "descripcion": "Jordan Bos - Australia"
+ },
+ {
+  "id": "AUS7",
+  "seccion": "AUS",
+  "descripcion": "Aziz Behich - Australia"
+ },
+ {
+  "id": "AUS8",
+  "seccion": "AUS",
+  "descripcion": "Cameron Burgess - Australia"
+ },
+ {
+  "id": "AUS9",
+  "seccion": "AUS",
+  "descripcion": "Lewis Miller - Australia"
+ },
+ {
+  "id": "AUS10",
+  "seccion": "AUS",
+  "descripcion": "Milos Degenek - Australia"
+ },
+ {
+  "id": "AUS11",
+  "seccion": "AUS",
+  "descripcion": "Jackson Irvine - Australia"
+ },
+ {
+  "id": "AUS12",
+  "seccion": "AUS",
+  "descripcion": "Riley McGree - Australia"
+ },
+ {
+  "id": "AUS13",
+  "seccion": "AUS",
+  "descripcion": "Team Photo - Australia"
+ },
+ {
+  "id": "AUS14",
+  "seccion": "AUS",
+  "descripcion": "Aiden O'Neill - Australia"
+ },
+ {
+  "id": "AUS15",
+  "seccion": "AUS",
+  "descripcion": "Connor Metcalfe - Australia"
+ },
+ {
+  "id": "AUS16",
+  "seccion": "AUS",
+  "descripcion": "Patrick Yazbek - Australia"
+ },
+ {
+  "id": "AUS17",
+  "seccion": "AUS",
+  "descripcion": "Craig Goodwin - Australia"
+ },
+ {
+  "id": "AUS18",
+  "seccion": "AUS",
+  "descripcion": "Kusini Vengi - Australia"
+ },
+ {
+  "id": "AUS19",
+  "seccion": "AUS",
+  "descripcion": "Nestory Irankunda - Australia"
+ },
+ {
+  "id": "AUS20",
+  "seccion": "AUS",
+  "descripcion": "Mohamed Touré - Australia"
+ },
+ {
+  "id": "TUR1",
+  "seccion": "TUR",
+  "descripcion": "Team Logo - Türkiye FOIL"
+ },
+ {
+  "id": "TUR2",
+  "seccion": "TUR",
+  "descripcion": "Ugurcan Cakir - Türkiye"
+ },
+ {
+  "id": "TUR3",
+  "seccion": "TUR",
+  "descripcion": "Mert Muldur - Türkiye"
+ },
+ {
+  "id": "TUR4",
+  "seccion": "TUR",
+  "descripcion": "Zeki Celik - Türkiye"
+ },
+ {
+  "id": "TUR5",
+  "seccion": "TUR",
+  "descripcion": "Abdulkerim Bardakci - Türkiye"
+ },
+ {
+  "id": "TUR6",
+  "seccion": "TUR",
+  "descripcion": "Caglar Soyuncu - Türkiye"
+ },
+ {
+  "id": "TUR7",
+  "seccion": "TUR",
+  "descripcion": "Merih Demiral - Türkiye"
+ },
+ {
+  "id": "TUR8",
+  "seccion": "TUR",
+  "descripcion": "Ferdi Kadioglu - Türkiye"
+ },
+ {
+  "id": "TUR9",
+  "seccion": "TUR",
+  "descripcion": "Kaan Ayhan - Türkiye"
+ },
+ {
+  "id": "TUR10",
+  "seccion": "TUR",
+  "descripcion": "Ismail Yuksek - Türkiye"
+ },
+ {
+  "id": "TUR11",
+  "seccion": "TUR",
+  "descripcion": "Hakan Calhanoglu - Türkiye"
+ },
+ {
+  "id": "TUR12",
+  "seccion": "TUR",
+  "descripcion": "Orkun Kokcu - Türkiye"
+ },
+ {
+  "id": "TUR13",
+  "seccion": "TUR",
+  "descripcion": "Team Photo - Türkiye"
+ },
+ {
+  "id": "TUR14",
+  "seccion": "TUR",
+  "descripcion": "Arda Guler - Türkiye"
+ },
+ {
+  "id": "TUR15",
+  "seccion": "TUR",
+  "descripcion": "Irfan Can Kahveci - Türkiye"
+ },
+ {
+  "id": "TUR16",
+  "seccion": "TUR",
+  "descripcion": "Yunus Akgun - Türkiye"
+ },
+ {
+  "id": "TUR17",
+  "seccion": "TUR",
+  "descripcion": "Can Uzun - Türkiye"
+ },
+ {
+  "id": "TUR18",
+  "seccion": "TUR",
+  "descripcion": "Baris Alper Yilmaz - Türkiye"
+ },
+ {
+  "id": "TUR19",
+  "seccion": "TUR",
+  "descripcion": "Kerem Akturkoglu - Türkiye"
+ },
+ {
+  "id": "TUR20",
+  "seccion": "TUR",
+  "descripcion": "Kenan Yildiz - Türkiye"
+ },
+ {
+  "id": "GER1",
+  "seccion": "GER",
+  "descripcion": "Team Logo - Germany FOIL"
+ },
+ {
+  "id": "GER2",
+  "seccion": "GER",
+  "descripcion": "Marc-André ter Stegen - Germany"
+ },
+ {
+  "id": "GER3",
+  "seccion": "GER",
+  "descripcion": "Jonathan Tah - Germany"
+ },
+ {
+  "id": "GER4",
+  "seccion": "GER",
+  "descripcion": "David Raum - Germany"
+ },
+ {
+  "id": "GER5",
+  "seccion": "GER",
+  "descripcion": "Nico Schlotterbeck - Germany"
+ },
+ {
+  "id": "GER6",
+  "seccion": "GER",
+  "descripcion": "Antonio Rüdiger - Germany"
+ },
+ {
+  "id": "GER7",
+  "seccion": "GER",
+  "descripcion": "Waldemar Anton - Germany"
+ },
+ {
+  "id": "GER8",
+  "seccion": "GER",
+  "descripcion": "Ridle Baku - Germany"
+ },
+ {
+  "id": "GER9",
+  "seccion": "GER",
+  "descripcion": "Maximilian Mittelstadt - Germany"
+ },
+ {
+  "id": "GER10",
+  "seccion": "GER",
+  "descripcion": "Joshua Kimmich - Germany"
+ },
+ {
+  "id": "GER11",
+  "seccion": "GER",
+  "descripcion": "Florian Wirtz - Germany"
+ },
+ {
+  "id": "GER12",
+  "seccion": "GER",
+  "descripcion": "Felix Nmecha - Germany"
+ },
+ {
+  "id": "GER13",
+  "seccion": "GER",
+  "descripcion": "Team Photo - Germany"
+ },
+ {
+  "id": "GER14",
+  "seccion": "GER",
+  "descripcion": "Leon Goretzka - Germany"
+ },
+ {
+  "id": "GER15",
+  "seccion": "GER",
+  "descripcion": "Jamal Musiala - Germany"
+ },
+ {
+  "id": "GER16",
+  "seccion": "GER",
+  "descripcion": "Serge Gnabry - Germany"
+ },
+ {
+  "id": "GER17",
+  "seccion": "GER",
+  "descripcion": "Kai Havertz - Germany"
+ },
+ {
+  "id": "GER18",
+  "seccion": "GER",
+  "descripcion": "Leroy Sane - Germany"
+ },
+ {
+  "id": "GER19",
+  "seccion": "GER",
+  "descripcion": "Karim Adeyemi - Germany"
+ },
+ {
+  "id": "GER20",
+  "seccion": "GER",
+  "descripcion": "Nick Woltemade - Germany"
+ },
+ {
+  "id": "CUW1",
+  "seccion": "CUW",
+  "descripcion": "Team Logo - Curaçao FOIL"
+ },
+ {
+  "id": "CUW2",
+  "seccion": "CUW",
+  "descripcion": "Eloy Room - Curaçao"
+ },
+ {
+  "id": "CUW3",
+  "seccion": "CUW",
+  "descripcion": "Armando Obispo - Curaçao"
+ },
+ {
+  "id": "CUW4",
+  "seccion": "CUW",
+  "descripcion": "Sherel Floranus - Curaçao"
+ },
+ {
+  "id": "CUW5",
+  "seccion": "CUW",
+  "descripcion": "Jurien Gaari - Curaçao"
+ },
+ {
+  "id": "CUW6",
+  "seccion": "CUW",
+  "descripcion": "Joshua Brenet - Curaçao"
+ },
+ {
+  "id": "CUW7",
+  "seccion": "CUW",
+  "descripcion": "Roshon Van Eijma - Curaçao"
+ },
+ {
+  "id": "CUW8",
+  "seccion": "CUW",
+  "descripcion": "Shurandy Sambo - Curaçao"
+ },
+ {
+  "id": "CUW9",
+  "seccion": "CUW",
+  "descripcion": "Livano Comenencia - Curaçao"
+ },
+ {
+  "id": "CUW10",
+  "seccion": "CUW",
+  "descripcion": "Godfried Roemeratoe - Curaçao"
+ },
+ {
+  "id": "CUW11",
+  "seccion": "CUW",
+  "descripcion": "Juninho Bacuna - Curaçao"
+ },
+ {
+  "id": "CUW12",
+  "seccion": "CUW",
+  "descripcion": "Leandro Bacuna - Curaçao"
+ },
+ {
+  "id": "CUW13",
+  "seccion": "CUW",
+  "descripcion": "Team Photo - Curaçao"
+ },
+ {
+  "id": "CUW14",
+  "seccion": "CUW",
+  "descripcion": "Tahith Chong - Curaçao"
+ },
+ {
+  "id": "CUW15",
+  "seccion": "CUW",
+  "descripcion": "Kenji Gorre - Curaçao"
+ },
+ {
+  "id": "CUW16",
+  "seccion": "CUW",
+  "descripcion": "Jearl Margaritha - Curaçao"
+ },
+ {
+  "id": "CUW17",
+  "seccion": "CUW",
+  "descripcion": "Jurgen Locadia - Curaçao"
+ },
+ {
+  "id": "CUW18",
+  "seccion": "CUW",
+  "descripcion": "Jeremy Antonisse - Curaçao"
+ },
+ {
+  "id": "CUW19",
+  "seccion": "CUW",
+  "descripcion": "Gervane Kastaneer - Curaçao"
+ },
+ {
+  "id": "CUW20",
+  "seccion": "CUW",
+  "descripcion": "Sontje Hansen - Curaçao"
+ },
+ {
+  "id": "CIV1",
+  "seccion": "CIV",
+  "descripcion": "Team Logo - Ivory Coast FOIL"
+ },
+ {
+  "id": "CIV2",
+  "seccion": "CIV",
+  "descripcion": "Yahia Fofana - Ivory Coast"
+ },
+ {
+  "id": "CIV3",
+  "seccion": "CIV",
+  "descripcion": "Ghislain Konan - Ivory Coast"
+ },
+ {
+  "id": "CIV4",
+  "seccion": "CIV",
+  "descripcion": "Wilfried Singo - Ivory Coast"
+ },
+ {
+  "id": "CIV5",
+  "seccion": "CIV",
+  "descripcion": "Odilon Kossounou - Ivory Coast"
+ },
+ {
+  "id": "CIV6",
+  "seccion": "CIV",
+  "descripcion": "Evan Ndicka - Ivory Coast"
+ },
+ {
+  "id": "CIV7",
+  "seccion": "CIV",
+  "descripcion": "Willy Boly - Ivory Coast"
+ },
+ {
+  "id": "CIV8",
+  "seccion": "CIV",
+  "descripcion": "Emmanuel Agbadou - Ivory Coast"
+ },
+ {
+  "id": "CIV9",
+  "seccion": "CIV",
+  "descripcion": "Ousmane Diomande - Ivory Coast"
+ },
+ {
+  "id": "CIV10",
+  "seccion": "CIV",
+  "descripcion": "Franck Kessie - Ivory Coast"
+ },
+ {
+  "id": "CIV11",
+  "seccion": "CIV",
+  "descripcion": "Seko Fofana - Ivory Coast"
+ },
+ {
+  "id": "CIV12",
+  "seccion": "CIV",
+  "descripcion": "Ibrahim Sangare - Ivory Coast"
+ },
+ {
+  "id": "CIV13",
+  "seccion": "CIV",
+  "descripcion": "Team Photo - Ivory Coast"
+ },
+ {
+  "id": "CIV14",
+  "seccion": "CIV",
+  "descripcion": "Jean-Philippe Gbamin - Ivory Coast"
+ },
+ {
+  "id": "CIV15",
+  "seccion": "CIV",
+  "descripcion": "Amad Diallo - Ivory Coast"
+ },
+ {
+  "id": "CIV16",
+  "seccion": "CIV",
+  "descripcion": "Sébastien Haller - Ivory Coast"
+ },
+ {
+  "id": "CIV17",
+  "seccion": "CIV",
+  "descripcion": "Simon Adingra - Ivory Coast"
+ },
+ {
+  "id": "CIV18",
+  "seccion": "CIV",
+  "descripcion": "Yan Diomande - Ivory Coast"
+ },
+ {
+  "id": "CIV19",
+  "seccion": "CIV",
+  "descripcion": "Evann Guessand - Ivory Coast"
+ },
+ {
+  "id": "CIV20",
+  "seccion": "CIV",
+  "descripcion": "Oumar Diakite - Ivory Coast"
+ },
+ {
+  "id": "ECU1",
+  "seccion": "ECU",
+  "descripcion": "Team Logo - Ecuador FOIL"
+ },
+ {
+  "id": "ECU2",
+  "seccion": "ECU",
+  "descripcion": "Hernán Galíndez - Ecuador"
+ },
+ {
+  "id": "ECU3",
+  "seccion": "ECU",
+  "descripcion": "Gonzalo Valle - Ecuador"
+ },
+ {
+  "id": "ECU4",
+  "seccion": "ECU",
+  "descripcion": "Piero Hincapié - Ecuador"
+ },
+ {
+  "id": "ECU5",
+  "seccion": "ECU",
+  "descripcion": "Pervis Estupiñán - Ecuador"
+ },
+ {
+  "id": "ECU6",
+  "seccion": "ECU",
+  "descripcion": "Willian Pacho - Ecuador"
+ },
+ {
+  "id": "ECU7",
+  "seccion": "ECU",
+  "descripcion": "Ángelo Preciado - Ecuador"
+ },
+ {
+  "id": "ECU8",
+  "seccion": "ECU",
+  "descripcion": "Joel Ordóñez - Ecuador"
+ },
+ {
+  "id": "ECU9",
+  "seccion": "ECU",
+  "descripcion": "Moises Caicedo - Ecuador"
+ },
+ {
+  "id": "ECU10",
+  "seccion": "ECU",
+  "descripcion": "Alan Franco - Ecuador"
+ },
+ {
+  "id": "ECU11",
+  "seccion": "ECU",
+  "descripcion": "Kendry Paez - Ecuador"
+ },
+ {
+  "id": "ECU12",
+  "seccion": "ECU",
+  "descripcion": "Pedro Vite - Ecuador"
+ },
+ {
+  "id": "ECU13",
+  "seccion": "ECU",
+  "descripcion": "Team Photo - Ecuador"
+ },
+ {
+  "id": "ECU14",
+  "seccion": "ECU",
+  "descripcion": "John Veboah - Ecuador"
+ },
+ {
+  "id": "ECU15",
+  "seccion": "ECU",
+  "descripcion": "Leonardo Campana - Ecuador"
+ },
+ {
+  "id": "ECU16",
+  "seccion": "ECU",
+  "descripcion": "Gonzalo Plata - Ecuador"
+ },
+ {
+  "id": "ECU17",
+  "seccion": "ECU",
+  "descripcion": "Nilson Angulo - Ecuador"
+ },
+ {
+  "id": "ECU18",
+  "seccion": "ECU",
+  "descripcion": "Alan Minda - Ecuador"
+ },
+ {
+  "id": "ECU19",
+  "seccion": "ECU",
+  "descripcion": "Kevin Rodriguez - Ecuador"
+ },
+ {
+  "id": "ECU20",
+  "seccion": "ECU",
+  "descripcion": "Enner Valencia - Ecuador"
+ },
+ {
+  "id": "NED1",
+  "seccion": "NED",
+  "descripcion": "Team Logo - Netherlands FOIL"
+ },
+ {
+  "id": "NED2",
+  "seccion": "NED",
+  "descripcion": "Bart Verbruggen - Netherlands"
+ },
+ {
+  "id": "NED3",
+  "seccion": "NED",
+  "descripcion": "Virgil van Dijk - Netherlands"
+ },
+ {
+  "id": "NED4",
+  "seccion": "NED",
+  "descripcion": "Micky van de Ven - Netherlands"
+ },
+ {
+  "id": "NED5",
+  "seccion": "NED",
+  "descripcion": "Jurrien Timber - Netherlands"
+ },
+ {
+  "id": "NED6",
+  "seccion": "NED",
+  "descripcion": "Denzel Dumfries - Netherlands"
+ },
+ {
+  "id": "NED7",
+  "seccion": "NED",
+  "descripcion": "Nathan Aké - Netherlands"
+ },
+ {
+  "id": "NED8",
+  "seccion": "NED",
+  "descripcion": "Jeremie Frimpong - Netherlands"
+ },
+ {
+  "id": "NED9",
+  "seccion": "NED",
+  "descripcion": "Jan Paul van Hecke - Netherlands"
+ },
+ {
+  "id": "NED10",
+  "seccion": "NED",
+  "descripcion": "Tijjani Reijnders - Netherlands"
+ },
+ {
+  "id": "NED11",
+  "seccion": "NED",
+  "descripcion": "Ryan Gravenberch - Netherlands"
+ },
+ {
+  "id": "NED12",
+  "seccion": "NED",
+  "descripcion": "Teun Koopmeiners - Netherlands"
+ },
+ {
+  "id": "NED13",
+  "seccion": "NED",
+  "descripcion": "Team Photo - Netherlands"
+ },
+ {
+  "id": "NED14",
+  "seccion": "NED",
+  "descripcion": "Frenkie de Jong - Netherlands"
+ },
+ {
+  "id": "NED15",
+  "seccion": "NED",
+  "descripcion": "Xavi Simons - Netherlands"
+ },
+ {
+  "id": "NED16",
+  "seccion": "NED",
+  "descripcion": "Justin Kluivert - Netherlands"
+ },
+ {
+  "id": "NED17",
+  "seccion": "NED",
+  "descripcion": "Memphis Depay - Netherlands"
+ },
+ {
+  "id": "NED18",
+  "seccion": "NED",
+  "descripcion": "Donyell Malen - Netherlands"
+ },
+ {
+  "id": "NED19",
+  "seccion": "NED",
+  "descripcion": "Wout Weghorst - Netherlands"
+ },
+ {
+  "id": "NED20",
+  "seccion": "NED",
+  "descripcion": "Cody Gakpo - Netherlands"
+ },
+ {
+  "id": "JPN1",
+  "seccion": "JPN",
+  "descripcion": "Team Logo - Japan FOIL"
+ },
+ {
+  "id": "JPN2",
+  "seccion": "JPN",
+  "descripcion": "Zion Suzuki - Japan"
+ },
+ {
+  "id": "JPN3",
+  "seccion": "JPN",
+  "descripcion": "Henry Heroki Mochizuki - Japan"
+ },
+ {
+  "id": "JPN4",
+  "seccion": "JPN",
+  "descripcion": "Ayumu Seko - Japan"
+ },
+ {
+  "id": "JPN5",
+  "seccion": "JPN",
+  "descripcion": "Junnosuke Suzuki - Japan"
+ },
+ {
+  "id": "JPN6",
+  "seccion": "JPN",
+  "descripcion": "Shogo Taniguchi - Japan"
+ },
+ {
+  "id": "JPN7",
+  "seccion": "JPN",
+  "descripcion": "Tsuyoshi Watanabe - Japan"
+ },
+ {
+  "id": "JPN8",
+  "seccion": "JPN",
+  "descripcion": "Kaishu Sano - Japan"
+ },
+ {
+  "id": "JPN9",
+  "seccion": "JPN",
+  "descripcion": "Yuki Soma - Japan"
+ },
+ {
+  "id": "JPN10",
+  "seccion": "JPN",
+  "descripcion": "Ao Tanaka - Japan"
+ },
+ {
+  "id": "JPN11",
+  "seccion": "JPN",
+  "descripcion": "Daichi Kamada - Japan"
+ },
+ {
+  "id": "JPN12",
+  "seccion": "JPN",
+  "descripcion": "Takefusa Kubo - Japan"
+ },
+ {
+  "id": "JPN13",
+  "seccion": "JPN",
+  "descripcion": "Team Photo - Japan"
+ },
+ {
+  "id": "JPN14",
+  "seccion": "JPN",
+  "descripcion": "Ritsu Doan - Japan"
+ },
+ {
+  "id": "JPN15",
+  "seccion": "JPN",
+  "descripcion": "Keito Nakamura - Japan"
+ },
+ {
+  "id": "JPN16",
+  "seccion": "JPN",
+  "descripcion": "Takumi Minamino - Japan"
+ },
+ {
+  "id": "JPN17",
+  "seccion": "JPN",
+  "descripcion": "Shuto Machino - Japan"
+ },
+ {
+  "id": "JPN18",
+  "seccion": "JPN",
+  "descripcion": "Junya Ito - Japan"
+ },
+ {
+  "id": "JPN19",
+  "seccion": "JPN",
+  "descripcion": "Koki Ogawa - Japan"
+ },
+ {
+  "id": "JPN20",
+  "seccion": "JPN",
+  "descripcion": "Ayase Ueda - Japan"
+ },
+ {
+  "id": "SWE1",
+  "seccion": "SWE",
+  "descripcion": "Team Logo - Sweden FOIL"
+ },
+ {
+  "id": "SWE2",
+  "seccion": "SWE",
+  "descripcion": "Victor Johansson - Sweden"
+ },
+ {
+  "id": "SWE3",
+  "seccion": "SWE",
+  "descripcion": "Isak Hien - Sweden"
+ },
+ {
+  "id": "SWE4",
+  "seccion": "SWE",
+  "descripcion": "Gabriel Gudmundsson - Sweden"
+ },
+ {
+  "id": "SWE5",
+  "seccion": "SWE",
+  "descripcion": "Emil Holm - Sweden"
+ },
+ {
+  "id": "SWE6",
+  "seccion": "SWE",
+  "descripcion": "Victor Nilsson Lindelöf - Sweden"
+ },
+ {
+  "id": "SWE7",
+  "seccion": "SWE",
+  "descripcion": "Gustaf Lagerbielke - Sweden"
+ },
+ {
+  "id": "SWE8",
+  "seccion": "SWE",
+  "descripcion": "Lucas Bergvall - Sweden"
+ },
+ {
+  "id": "SWE9",
+  "seccion": "SWE",
+  "descripcion": "Hugo Larsson - Sweden"
+ },
+ {
+  "id": "SWE10",
+  "seccion": "SWE",
+  "descripcion": "Jesper Karlström - Sweden"
+ },
+ {
+  "id": "SWE11",
+  "seccion": "SWE",
+  "descripcion": "Yasin Ayari - Sweden"
+ },
+ {
+  "id": "SWE12",
+  "seccion": "SWE",
+  "descripcion": "Mattias Svanberg - Sweden"
+ },
+ {
+  "id": "SWE13",
+  "seccion": "SWE",
+  "descripcion": "Team Photo - Sweden"
+ },
+ {
+  "id": "SWE14",
+  "seccion": "SWE",
+  "descripcion": "Daniel Svensson - Sweden"
+ },
+ {
+  "id": "SWE15",
+  "seccion": "SWE",
+  "descripcion": "Ken Sema - Sweden"
+ },
+ {
+  "id": "SWE16",
+  "seccion": "SWE",
+  "descripcion": "Roony Bardghji - Sweden"
+ },
+ {
+  "id": "SWE17",
+  "seccion": "SWE",
+  "descripcion": "Dejan Kulusevski - Sweden"
+ },
+ {
+  "id": "SWE18",
+  "seccion": "SWE",
+  "descripcion": "Anthony Elanga - Sweden"
+ },
+ {
+  "id": "SWE19",
+  "seccion": "SWE",
+  "descripcion": "Alexander Isak - Sweden"
+ },
+ {
+  "id": "SWE20",
+  "seccion": "SWE",
+  "descripcion": "Viktor Gyökeres - Sweden"
+ },
+ {
+  "id": "TUN1",
+  "seccion": "TUN",
+  "descripcion": "Team Logo - Tunisia FOIL"
+ },
+ {
+  "id": "TUN2",
+  "seccion": "TUN",
+  "descripcion": "Bechir Ben Said - Tunisia"
+ },
+ {
+  "id": "TUN3",
+  "seccion": "TUN",
+  "descripcion": "Aymen Dahmen - Tunisia"
+ },
+ {
+  "id": "TUN4",
+  "seccion": "TUN",
+  "descripcion": "Yan Valery - Tunisia"
+ },
+ {
+  "id": "TUN5",
+  "seccion": "TUN",
+  "descripcion": "Montassar Talbi - Tunisia"
+ },
+ {
+  "id": "TUN6",
+  "seccion": "TUN",
+  "descripcion": "Yassine Meriah - Tunisia"
+ },
+ {
+  "id": "TUN7",
+  "seccion": "TUN",
+  "descripcion": "Ali Abdi - Tunisia"
+ },
+ {
+  "id": "TUN8",
+  "seccion": "TUN",
+  "descripcion": "Dylan Bronn - Tunisia"
+ },
+ {
+  "id": "TUN9",
+  "seccion": "TUN",
+  "descripcion": "Ellyes Skhiri - Tunisia"
+ },
+ {
+  "id": "TUN10",
+  "seccion": "TUN",
+  "descripcion": "Aissa Laidouni - Tunisia"
+ },
+ {
+  "id": "TUN11",
+  "seccion": "TUN",
+  "descripcion": "Ferjani Sassi - Tunisia"
+ },
+ {
+  "id": "TUN12",
+  "seccion": "TUN",
+  "descripcion": "Mohamed Ali Ben Romdhane - Tunisia"
+ },
+ {
+  "id": "TUN13",
+  "seccion": "TUN",
+  "descripcion": "Team Photo - Tunisia"
+ },
+ {
+  "id": "TUN14",
+  "seccion": "TUN",
+  "descripcion": "Hannibal Mejbri - Tunisia"
+ },
+ {
+  "id": "TUN15",
+  "seccion": "TUN",
+  "descripcion": "Elias Achouri - Tunisia"
+ },
+ {
+  "id": "TUN16",
+  "seccion": "TUN",
+  "descripcion": "Elias Saad - Tunisia"
+ },
+ {
+  "id": "TUN17",
+  "seccion": "TUN",
+  "descripcion": "Hazem Mastouri - Tunisia"
+ },
+ {
+  "id": "TUN18",
+  "seccion": "TUN",
+  "descripcion": "Ismael Gharbi - Tunisia"
+ },
+ {
+  "id": "TUN19",
+  "seccion": "TUN",
+  "descripcion": "Sayfallah Ltaief - Tunisia"
+ },
+ {
+  "id": "TUN20",
+  "seccion": "TUN",
+  "descripcion": "Naim Sliti - Tunisia"
+ },
+ {
+  "id": "BEL1",
+  "seccion": "BEL",
+  "descripcion": "Team Logo - Belgium FOIL"
+ },
+ {
+  "id": "BEL2",
+  "seccion": "BEL",
+  "descripcion": "Thibaut Courtois - Belgium"
+ },
+ {
+  "id": "BEL3",
+  "seccion": "BEL",
+  "descripcion": "Arthur Theate - Belgium"
+ },
+ {
+  "id": "BEL4",
+  "seccion": "BEL",
+  "descripcion": "Timothy Castagne - Belgium"
+ },
+ {
+  "id": "BEL5",
+  "seccion": "BEL",
+  "descripcion": "Zeno Debast - Belgium"
+ },
+ {
+  "id": "BEL6",
+  "seccion": "BEL",
+  "descripcion": "Brandon Mechele - Belgium"
+ },
+ {
+  "id": "BEL7",
+  "seccion": "BEL",
+  "descripcion": "Maxim De Cuyper - Belgium"
+ },
+ {
+  "id": "BEL8",
+  "seccion": "BEL",
+  "descripcion": "Thomas Meunier - Belgium"
+ },
+ {
+  "id": "BEL9",
+  "seccion": "BEL",
+  "descripcion": "Youri Tielemans - Belgium"
+ },
+ {
+  "id": "BEL10",
+  "seccion": "BEL",
+  "descripcion": "Amadou Onana - Belgium"
+ },
+ {
+  "id": "BEL11",
+  "seccion": "BEL",
+  "descripcion": "Nicolas Raskin - Belgium"
+ },
+ {
+  "id": "BEL12",
+  "seccion": "BEL",
+  "descripcion": "Alexis Saelemaekers - Belgium"
+ },
+ {
+  "id": "BEL13",
+  "seccion": "BEL",
+  "descripcion": "Team Photo - Belgium"
+ },
+ {
+  "id": "BEL14",
+  "seccion": "BEL",
+  "descripcion": "Hans Vanaken - Belgium"
+ },
+ {
+  "id": "BEL15",
+  "seccion": "BEL",
+  "descripcion": "Kevin De Bruyne - Belgium"
+ },
+ {
+  "id": "BEL16",
+  "seccion": "BEL",
+  "descripcion": "Jérémy Doku - Belgium"
+ },
+ {
+  "id": "BEL17",
+  "seccion": "BEL",
+  "descripcion": "Charles De Ketelaere - Belgium"
+ },
+ {
+  "id": "BEL18",
+  "seccion": "BEL",
+  "descripcion": "Leandro Trossard - Belgium"
+ },
+ {
+  "id": "BEL19",
+  "seccion": "BEL",
+  "descripcion": "Loïs Openda - Belgium"
+ },
+ {
+  "id": "BEL20",
+  "seccion": "BEL",
+  "descripcion": "Romelu Lukaku - Belgium"
+ },
+ {
+  "id": "EGY1",
+  "seccion": "EGY",
+  "descripcion": "Team Logo - Egypt FOIL"
+ },
+ {
+  "id": "EGY2",
+  "seccion": "EGY",
+  "descripcion": "Mohamed El Shenawy - Egypt"
+ },
+ {
+  "id": "EGY3",
+  "seccion": "EGY",
+  "descripcion": "Mohamed Hany - Egypt"
+ },
+ {
+  "id": "EGY4",
+  "seccion": "EGY",
+  "descripcion": "Mohamed Hamdy - Egypt"
+ },
+ {
+  "id": "EGY5",
+  "seccion": "EGY",
+  "descripcion": "Yasser Ibrahim - Egypt"
+ },
+ {
+  "id": "EGY6",
+  "seccion": "EGY",
+  "descripcion": "Khaled Sobhi - Egypt"
+ },
+ {
+  "id": "EGY7",
+  "seccion": "EGY",
+  "descripcion": "Ramy Rabia - Egypt"
+ },
+ {
+  "id": "EGY8",
+  "seccion": "EGY",
+  "descripcion": "Hossam Abdelmaguid - Egypt"
+ },
+ {
+  "id": "EGY9",
+  "seccion": "EGY",
+  "descripcion": "Ahmed Fatouh - Egypt"
+ },
+ {
+  "id": "EGY10",
+  "seccion": "EGY",
+  "descripcion": "Marwan Attia - Egypt"
+ },
+ {
+  "id": "EGY11",
+  "seccion": "EGY",
+  "descripcion": "Zizo - Egypt"
+ },
+ {
+  "id": "EGY12",
+  "seccion": "EGY",
+  "descripcion": "Hamdy Fathy - Egypt"
+ },
+ {
+  "id": "EGY13",
+  "seccion": "EGY",
+  "descripcion": "Team Photo - Egypt"
+ },
+ {
+  "id": "EGY14",
+  "seccion": "EGY",
+  "descripcion": "Mohamed Lasheen - Egypt"
+ },
+ {
+  "id": "EGY15",
+  "seccion": "EGY",
+  "descripcion": "Emam Ashour - Egypt"
+ },
+ {
+  "id": "EGY16",
+  "seccion": "EGY",
+  "descripcion": "Osama Faisal - Egypt"
+ },
+ {
+  "id": "EGY17",
+  "seccion": "EGY",
+  "descripcion": "Mohamed Salah - Egypt"
+ },
+ {
+  "id": "EGY18",
+  "seccion": "EGY",
+  "descripcion": "Mostafa Mohamed - Egypt"
+ },
+ {
+  "id": "EGY19",
+  "seccion": "EGY",
+  "descripcion": "Trezeguet - Egypt"
+ },
+ {
+  "id": "EGY20",
+  "seccion": "EGY",
+  "descripcion": "Omar Marmoush - Egypt"
+ },
+ {
+  "id": "IRN1",
+  "seccion": "IRN",
+  "descripcion": "Team Logo - Iran FOIL"
+ },
+ {
+  "id": "IRN2",
+  "seccion": "IRN",
+  "descripcion": "Alireza Beiranvand - Iran"
+ },
+ {
+  "id": "IRN3",
+  "seccion": "IRN",
+  "descripcion": "Morteza Pouraliganji - Iran"
+ },
+ {
+  "id": "IRN4",
+  "seccion": "IRN",
+  "descripcion": "Ehsan Hajsafi - Iran"
+ },
+ {
+  "id": "IRN5",
+  "seccion": "IRN",
+  "descripcion": "Milad Mohammadi - Iran"
+ },
+ {
+  "id": "IRN6",
+  "seccion": "IRN",
+  "descripcion": "Shojae Khalilzadeh - Iran"
+ },
+ {
+  "id": "IRN7",
+  "seccion": "IRN",
+  "descripcion": "Ramin Rezaeian - Iran"
+ },
+ {
+  "id": "IRN8",
+  "seccion": "IRN",
+  "descripcion": "Hossein Kanaani - Iran"
+ },
+ {
+  "id": "IRN9",
+  "seccion": "IRN",
+  "descripcion": "Sadegh Moharrami - Iran"
+ },
+ {
+  "id": "IRN10",
+  "seccion": "IRN",
+  "descripcion": "Saleh Hardani - Iran"
+ },
+ {
+  "id": "IRN11",
+  "seccion": "IRN",
+  "descripcion": "Saeed Ezatolahi - Iran"
+ },
+ {
+  "id": "IRN12",
+  "seccion": "IRN",
+  "descripcion": "Saman Ghoddos - Iran"
+ },
+ {
+  "id": "IRN13",
+  "seccion": "IRN",
+  "descripcion": "Team Photo - Iran"
+ },
+ {
+  "id": "IRN14",
+  "seccion": "IRN",
+  "descripcion": "Omid Noorafkan - Iran"
+ },
+ {
+  "id": "IRN15",
+  "seccion": "IRN",
+  "descripcion": "Roozbeh Cheshmi - Iran"
+ },
+ {
+  "id": "IRN16",
+  "seccion": "IRN",
+  "descripcion": "Mohammad Mohebi - Iran"
+ },
+ {
+  "id": "IRN17",
+  "seccion": "IRN",
+  "descripcion": "Sardar Azmoun - Iran"
+ },
+ {
+  "id": "IRN18",
+  "seccion": "IRN",
+  "descripcion": "Mehdi Taremi - Iran"
+ },
+ {
+  "id": "IRN19",
+  "seccion": "IRN",
+  "descripcion": "Alireza Jahanbakhsh - Iran"
+ },
+ {
+  "id": "IRN20",
+  "seccion": "IRN",
+  "descripcion": "Ali Gholizadeh - Iran"
+ },
+ {
+  "id": "NZL1",
+  "seccion": "NZL",
+  "descripcion": "Team Logo - New Zealand FOIL"
+ },
+ {
+  "id": "NZL2",
+  "seccion": "NZL",
+  "descripcion": "Max Crocombe Payne - New Zealand"
+ },
+ {
+  "id": "NZL3",
+  "seccion": "NZL",
+  "descripcion": "Alex Paulsen - New Zealand"
+ },
+ {
+  "id": "NZL4",
+  "seccion": "NZL",
+  "descripcion": "Michael Boxall - New Zealand"
+ },
+ {
+  "id": "NZL5",
+  "seccion": "NZL",
+  "descripcion": "Liberato Cacace - New Zealand"
+ },
+ {
+  "id": "NZL6",
+  "seccion": "NZL",
+  "descripcion": "Tim Payne - New Zealand"
+ },
+ {
+  "id": "NZL7",
+  "seccion": "NZL",
+  "descripcion": "Tyler Bindon - New Zealand"
+ },
+ {
+  "id": "NZL8",
+  "seccion": "NZL",
+  "descripcion": "Francis de Vries - New Zealand"
+ },
+ {
+  "id": "NZL9",
+  "seccion": "NZL",
+  "descripcion": "Finn Surman - New Zealand"
+ },
+ {
+  "id": "NZL10",
+  "seccion": "NZL",
+  "descripcion": "Joe Bell - New Zealand"
+ },
+ {
+  "id": "NZL11",
+  "seccion": "NZL",
+  "descripcion": "Sarpreet Singh - New Zealand"
+ },
+ {
+  "id": "NZL12",
+  "seccion": "NZL",
+  "descripcion": "Ryan Thomas - New Zealand"
+ },
+ {
+  "id": "NZL13",
+  "seccion": "NZL",
+  "descripcion": "Team Photo - New Zealand"
+ },
+ {
+  "id": "NZL14",
+  "seccion": "NZL",
+  "descripcion": "Matthew Garbett - New Zealand"
+ },
+ {
+  "id": "NZL15",
+  "seccion": "NZL",
+  "descripcion": "Marko Stamenić - New Zealand"
+ },
+ {
+  "id": "NZL16",
+  "seccion": "NZL",
+  "descripcion": "Ben Old - New Zealand"
+ },
+ {
+  "id": "NZL17",
+  "seccion": "NZL",
+  "descripcion": "Chris Wood - New Zealand"
+ },
+ {
+  "id": "NZL18",
+  "seccion": "NZL",
+  "descripcion": "Elijah Just - New Zealand"
+ },
+ {
+  "id": "NZL19",
+  "seccion": "NZL",
+  "descripcion": "Callum McCowatt - New Zealand"
+ },
+ {
+  "id": "NZL20",
+  "seccion": "NZL",
+  "descripcion": "Kosta Barbarouses - New Zealand"
+ },
+ {
+  "id": "ESP1",
+  "seccion": "ESP",
+  "descripcion": "Team Logo - Spain FOIL"
+ },
+ {
+  "id": "ESP2",
+  "seccion": "ESP",
+  "descripcion": "Unai Simon - Spain"
+ },
+ {
+  "id": "ESP3",
+  "seccion": "ESP",
+  "descripcion": "Robin Le Normand - Spain"
+ },
+ {
+  "id": "ESP4",
+  "seccion": "ESP",
+  "descripcion": "Aymeric Laporte - Spain"
+ },
+ {
+  "id": "ESP5",
+  "seccion": "ESP",
+  "descripcion": "Dean Huijsen - Spain"
+ },
+ {
+  "id": "ESP6",
+  "seccion": "ESP",
+  "descripcion": "Pedro Porro - Spain"
+ },
+ {
+  "id": "ESP7",
+  "seccion": "ESP",
+  "descripcion": "Dani Carvajal - Spain"
+ },
+ {
+  "id": "ESP8",
+  "seccion": "ESP",
+  "descripcion": "Marc Cucurella - Spain"
+ },
+ {
+  "id": "ESP9",
+  "seccion": "ESP",
+  "descripcion": "Martín Zubimendi - Spain"
+ },
+ {
+  "id": "ESP10",
+  "seccion": "ESP",
+  "descripcion": "Rodri - Spain"
+ },
+ {
+  "id": "ESP11",
+  "seccion": "ESP",
+  "descripcion": "Pedri - Spain"
+ },
+ {
+  "id": "ESP12",
+  "seccion": "ESP",
+  "descripcion": "Fabian Ruiz - Spain"
+ },
+ {
+  "id": "ESP13",
+  "seccion": "ESP",
+  "descripcion": "Team Photo - Spain"
+ },
+ {
+  "id": "ESP14",
+  "seccion": "ESP",
+  "descripcion": "Mikel Merino - Spain"
+ },
+ {
+  "id": "ESP15",
+  "seccion": "ESP",
+  "descripcion": "Lamine Yamal - Spain"
+ },
+ {
+  "id": "ESP16",
+  "seccion": "ESP",
+  "descripcion": "Dani Olmo - Spain"
+ },
+ {
+  "id": "ESP17",
+  "seccion": "ESP",
+  "descripcion": "Nico Williams - Spain"
+ },
+ {
+  "id": "ESP18",
+  "seccion": "ESP",
+  "descripcion": "Ferran Torres - Spain"
+ },
+ {
+  "id": "ESP19",
+  "seccion": "ESP",
+  "descripcion": "Álvaro Morata - Spain"
+ },
+ {
+  "id": "ESP20",
+  "seccion": "ESP",
+  "descripcion": "Mikel Oyarzabal - Spain"
+ },
+ {
+  "id": "CPV1",
+  "seccion": "CPV",
+  "descripcion": "Team Logo - Cape Verde FOIL"
+ },
+ {
+  "id": "CPV2",
+  "seccion": "CPV",
+  "descripcion": "Vozinha - Cape Verde"
+ },
+ {
+  "id": "CPV3",
+  "seccion": "CPV",
+  "descripcion": "Logan Costa - Cape Verde"
+ },
+ {
+  "id": "CPV4",
+  "seccion": "CPV",
+  "descripcion": "Pico - Cape Verde"
+ },
+ {
+  "id": "CPV5",
+  "seccion": "CPV",
+  "descripcion": "Diney - Cape Verde"
+ },
+ {
+  "id": "CPV6",
+  "seccion": "CPV",
+  "descripcion": "Steven Moreira - Cape Verde"
+ },
+ {
+  "id": "CPV7",
+  "seccion": "CPV",
+  "descripcion": "Wagner Pina - Cape Verde"
+ },
+ {
+  "id": "CPV8",
+  "seccion": "CPV",
+  "descripcion": "Joao Paulo - Cape Verde"
+ },
+ {
+  "id": "CPV9",
+  "seccion": "CPV",
+  "descripcion": "Yannick Semedo - Cape Verde"
+ },
+ {
+  "id": "CPV10",
+  "seccion": "CPV",
+  "descripcion": "Kevin Pina - Cape Verde"
+ },
+ {
+  "id": "CPV11",
+  "seccion": "CPV",
+  "descripcion": "Patrick Andrade - Cape Verde"
+ },
+ {
+  "id": "CPV12",
+  "seccion": "CPV",
+  "descripcion": "Jamiro Monteiro - Cape Verde"
+ },
+ {
+  "id": "CPV13",
+  "seccion": "CPV",
+  "descripcion": "Team Photo - Cape Verde"
+ },
+ {
+  "id": "CPV14",
+  "seccion": "CPV",
+  "descripcion": "Deroy Duarte - Cape Verde"
+ },
+ {
+  "id": "CPV15",
+  "seccion": "CPV",
+  "descripcion": "Garry Rodrigues - Cape Verde"
+ },
+ {
+  "id": "CPV16",
+  "seccion": "CPV",
+  "descripcion": "Jovane Cabral - Cape Verde"
+ },
+ {
+  "id": "CPV17",
+  "seccion": "CPV",
+  "descripcion": "Ryan Mendes - Cape Verde"
+ },
+ {
+  "id": "CPV18",
+  "seccion": "CPV",
+  "descripcion": "Dailon Livramento - Cape Verde"
+ },
+ {
+  "id": "CPV19",
+  "seccion": "CPV",
+  "descripcion": "Willy Semedo - Cape Verde"
+ },
+ {
+  "id": "CPV20",
+  "seccion": "CPV",
+  "descripcion": "Bebe - Cape Verde"
+ },
+ {
+  "id": "KSA1",
+  "seccion": "KSA",
+  "descripcion": "Team Logo - Saudi Arabia FOIL"
+ },
+ {
+  "id": "KSA2",
+  "seccion": "KSA",
+  "descripcion": "Nawaf Alaqidi - Saudi Arabia"
+ },
+ {
+  "id": "KSA3",
+  "seccion": "KSA",
+  "descripcion": "Abdulrahman Al-Sanbi - Saudi Arabia"
+ },
+ {
+  "id": "KSA4",
+  "seccion": "KSA",
+  "descripcion": "Saud Abdulhamid - Saudi Arabia"
+ },
+ {
+  "id": "KSA5",
+  "seccion": "KSA",
+  "descripcion": "Nawaf Bouwashl - Saudi Arabia"
+ },
+ {
+  "id": "KSA6",
+  "seccion": "KSA",
+  "descripcion": "Jihad Thakri - Saudi Arabia"
+ },
+ {
+  "id": "KSA7",
+  "seccion": "KSA",
+  "descripcion": "Moteb Al-Harbi - Saudi Arabia"
+ },
+ {
+  "id": "KSA8",
+  "seccion": "KSA",
+  "descripcion": "Hassan Altambakti - Saudi Arabia"
+ },
+ {
+  "id": "KSA9",
+  "seccion": "KSA",
+  "descripcion": "Musab Aljuwayr - Saudi Arabia"
+ },
+ {
+  "id": "KSA10",
+  "seccion": "KSA",
+  "descripcion": "Ziyad Aljohani - Saudi Arabia"
+ },
+ {
+  "id": "KSA11",
+  "seccion": "KSA",
+  "descripcion": "Abdullah Alkhaibari - Saudi Arabia"
+ },
+ {
+  "id": "KAS12",
+  "seccion": "KSA",
+  "descripcion": "Nasser Aldawsari - Saudi Arabia"
+ },
+ {
+  "id": "KSA13",
+  "seccion": "KSA",
+  "descripcion": "Team Photo - Saudi Arabia"
+ },
+ {
+  "id": "KSA14",
+  "seccion": "KSA",
+  "descripcion": "Saleh Abu Alshamat - Saudi Arabia"
+ },
+ {
+  "id": "KSA15",
+  "seccion": "KSA",
+  "descripcion": "Marwan Alsahafi - Saudi Arabia"
+ },
+ {
+  "id": "KSA16",
+  "seccion": "KSA",
+  "descripcion": "Salem Aldawsari - Saudi Arabia"
+ },
+ {
+  "id": "KSA17",
+  "seccion": "KSA",
+  "descripcion": "Abdulrahman Al-Aboud - Saudi Arabia"
+ },
+ {
+  "id": "KSA18",
+  "seccion": "KSA",
+  "descripcion": "Feras Akbrikan - Saudi Arabia"
+ },
+ {
+  "id": "KSA19",
+  "seccion": "KSA",
+  "descripcion": "Saleh Alshehri - Saudi Arabia"
+ },
+ {
+  "id": "KSA20",
+  "seccion": "KSA",
+  "descripcion": "Abdullah Al-Hamdan - Saudi Arabia"
+ },
+ {
+  "id": "URU1",
+  "seccion": "URU",
+  "descripcion": "Team Logo - Uruguay FOIL"
+ },
+ {
+  "id": "URU2",
+  "seccion": "URU",
+  "descripcion": "Sergio Rochet - Uruguay"
+ },
+ {
+  "id": "URU3",
+  "seccion": "URU",
+  "descripcion": "Santiago Mele - Uruguay"
+ },
+ {
+  "id": "URU4",
+  "seccion": "URU",
+  "descripcion": "Ronald Araujo - Uruguay"
+ },
+ {
+  "id": "URU5",
+  "seccion": "URU",
+  "descripcion": "José María Giménez - Uruguay"
+ },
+ {
+  "id": "URU6",
+  "seccion": "URU",
+  "descripcion": "Sebastian Caceres - Uruguay"
+ },
+ {
+  "id": "URU7",
+  "seccion": "URU",
+  "descripcion": "Mathias Olivera - Uruguay"
+ },
+ {
+  "id": "URU8",
+  "seccion": "URU",
+  "descripcion": "Guillermo Varela - Uruguay"
+ },
+ {
+  "id": "URU9",
+  "seccion": "URU",
+  "descripcion": "Nahitan Nandez - Uruguay"
+ },
+ {
+  "id": "URU10",
+  "seccion": "URU",
+  "descripcion": "Federico Valverde - Uruguay"
+ },
+ {
+  "id": "URU11",
+  "seccion": "URU",
+  "descripcion": "Giorgian De Arrascaeta - Uruguay"
+ },
+ {
+  "id": "URU12",
+  "seccion": "URU",
+  "descripcion": "Rodrigo Bentancur - Uruguay"
+ },
+ {
+  "id": "URU13",
+  "seccion": "URU",
+  "descripcion": "Team Photo - Uruguay"
+ },
+ {
+  "id": "URU14",
+  "seccion": "URU",
+  "descripcion": "Manuel Ugarte - Uruguay"
+ },
+ {
+  "id": "URU15",
+  "seccion": "URU",
+  "descripcion": "Nicolás de la Cruz - Uruguay"
+ },
+ {
+  "id": "URU16",
+  "seccion": "URU",
+  "descripcion": "Maxi Araujo - Uruguay"
+ },
+ {
+  "id": "URU17",
+  "seccion": "URU",
+  "descripcion": "Darwin Núñez - Uruguay"
+ },
+ {
+  "id": "URU18",
+  "seccion": "URU",
+  "descripcion": "Federico Viñas - Uruguay"
+ },
+ {
+  "id": "URU19",
+  "seccion": "URU",
+  "descripcion": "Rodrigo Aguirre - Uruguay"
+ },
+ {
+  "id": "URU20",
+  "seccion": "URU",
+  "descripcion": "Facundo Pellistri - Uruguay"
+ },
+ {
+  "id": "FRA1",
+  "seccion": "FRA",
+  "descripcion": "Team Logo - France FOIL"
+ },
+ {
+  "id": "FRA2",
+  "seccion": "FRA",
+  "descripcion": "Mike Maignan - France"
+ },
+ {
+  "id": "FRA3",
+  "seccion": "FRA",
+  "descripcion": "Theo Hernandez - France"
+ },
+ {
+  "id": "FRA4",
+  "seccion": "FRA",
+  "descripcion": "William Saliba - France"
+ },
+ {
+  "id": "FRA5",
+  "seccion": "FRA",
+  "descripcion": "Jules Kounde - France"
+ },
+ {
+  "id": "FRA6",
+  "seccion": "FRA",
+  "descripcion": "Ibrahima Konate - France"
+ },
+ {
+  "id": "FRA7",
+  "seccion": "FRA",
+  "descripcion": "Dayot Upamecano - France"
+ },
+ {
+  "id": "FRA8",
+  "seccion": "FRA",
+  "descripcion": "Lucas Digne - France"
+ },
+ {
+  "id": "FRA9",
+  "seccion": "FRA",
+  "descripcion": "Aurélien Tchouaméni - France"
+ },
+ {
+  "id": "FRA10",
+  "seccion": "FRA",
+  "descripcion": "Eduardo Camavinga - France"
+ },
+ {
+  "id": "FRA11",
+  "seccion": "FRA",
+  "descripcion": "Manu Kone - France"
+ },
+ {
+  "id": "FRA12",
+  "seccion": "FRA",
+  "descripcion": "Adrien Rabiot - France"
+ },
+ {
+  "id": "FRA13",
+  "seccion": "FRA",
+  "descripcion": "Team Photo - France"
+ },
+ {
+  "id": "FRA14",
+  "seccion": "FRA",
+  "descripcion": "Michael Olise - France"
+ },
+ {
+  "id": "FRA15",
+  "seccion": "FRA",
+  "descripcion": "Ousmane Dembele - France"
+ },
+ {
+  "id": "FRA16",
+  "seccion": "FRA",
+  "descripcion": "Bradley Barcola - France"
+ },
+ {
+  "id": "FRA17",
+  "seccion": "FRA",
+  "descripcion": "Désiré Doué - France"
+ },
+ {
+  "id": "FRA18",
+  "seccion": "FRA",
+  "descripcion": "Kingsley Coman - France"
+ },
+ {
+  "id": "FRA19",
+  "seccion": "FRA",
+  "descripcion": "Hugo Ekitike - France"
+ },
+ {
+  "id": "FRA20",
+  "seccion": "FRA",
+  "descripcion": "Kylian Mbappe - France"
+ },
+ {
+  "id": "SEN1",
+  "seccion": "SEN",
+  "descripcion": "Team Logo - Senegal FOIL"
+ },
+ {
+  "id": "SEN2",
+  "seccion": "SEN",
+  "descripcion": "Edouard Mendy - Senegal"
+ },
+ {
+  "id": "SEN3",
+  "seccion": "SEN",
+  "descripcion": "Yehvann Diouf - Senegal"
+ },
+ {
+  "id": "SEN4",
+  "seccion": "SEN",
+  "descripcion": "Moussa Niakhaté - Senegal"
+ },
+ {
+  "id": "SEN5",
+  "seccion": "SEN",
+  "descripcion": "Abdoulaye Seck - Senegal"
+ },
+ {
+  "id": "SEN6",
+  "seccion": "SEN",
+  "descripcion": "Ismail Jakobs - Senegal"
+ },
+ {
+  "id": "SEN7",
+  "seccion": "SEN",
+  "descripcion": "El Hadji Malick Diouf - Senegal"
+ },
+ {
+  "id": "SEN8",
+  "seccion": "SEN",
+  "descripcion": "Kalidou Koulibaly - Senegal"
+ },
+ {
+  "id": "SEN9",
+  "seccion": "SEN",
+  "descripcion": "Idrissa Gana Gueye - Senegal"
+ },
+ {
+  "id": "SEN10",
+  "seccion": "SEN",
+  "descripcion": "Pape Matar Sarr - Senegal"
+ },
+ {
+  "id": "SEN11",
+  "seccion": "SEN",
+  "descripcion": "Pape Gueye - Senegal"
+ },
+ {
+  "id": "SEN12",
+  "seccion": "SEN",
+  "descripcion": "Habib Diarra - Senegal"
+ },
+ {
+  "id": "SEN13",
+  "seccion": "SEN",
+  "descripcion": "Team Photo - Senegal"
+ },
+ {
+  "id": "SEN14",
+  "seccion": "SEN",
+  "descripcion": "Lamine Camara - Senegal"
+ },
+ {
+  "id": "SEN15",
+  "seccion": "SEN",
+  "descripcion": "Sadio Mane - Senegal"
+ },
+ {
+  "id": "SEN16",
+  "seccion": "SEN",
+  "descripcion": "Ismaïla Sarr - Senegal"
+ },
+ {
+  "id": "SEN17",
+  "seccion": "SEN",
+  "descripcion": "Boulaye Dia - Senegal"
+ },
+ {
+  "id": "SEN18",
+  "seccion": "SEN",
+  "descripcion": "Iliman Ndiaye - Senegal"
+ },
+ {
+  "id": "SEN19",
+  "seccion": "SEN",
+  "descripcion": "Nicolas Jackson - Senegal"
+ },
+ {
+  "id": "SEN20",
+  "seccion": "SEN",
+  "descripcion": "Krepin Diatta - Senegal"
+ },
+ {
+  "id": "IRQ1",
+  "seccion": "IRQ",
+  "descripcion": "Team Logo - Iraq FOIL"
+ },
+ {
+  "id": "IRQ2",
+  "seccion": "IRQ",
+  "descripcion": "Jalal Hassan - Iraq"
+ },
+ {
+  "id": "IRQ3",
+  "seccion": "IRQ",
+  "descripcion": "Rebin Sulaka - Iraq"
+ },
+ {
+  "id": "IRQ4",
+  "seccion": "IRQ",
+  "descripcion": "Hussein Ali - Iraq"
+ },
+ {
+  "id": "IRQ5",
+  "seccion": "IRQ",
+  "descripcion": "Akam Hashem - Iraq"
+ },
+ {
+  "id": "IRQ6",
+  "seccion": "IRQ",
+  "descripcion": "Merchas Doski - Iraq"
+ },
+ {
+  "id": "IRQ7",
+  "seccion": "IRQ",
+  "descripcion": "Zaid Tahseen - Iraq"
+ },
+ {
+  "id": "IRQ8",
+  "seccion": "IRQ",
+  "descripcion": "Manaf Younis - Iraq"
+ },
+ {
+  "id": "IRQ9",
+  "seccion": "IRQ",
+  "descripcion": "Zidane Iqbal - Iraq"
+ },
+ {
+  "id": "IRQ10",
+  "seccion": "IRQ",
+  "descripcion": "Amir Al-Ammari - Iraq"
+ },
+ {
+  "id": "IRQ11",
+  "seccion": "IRQ",
+  "descripcion": "Ibrahim Bavesh - Iraq"
+ },
+ {
+  "id": "IRQ12",
+  "seccion": "IRQ",
+  "descripcion": "Ali Jasim - Iraq"
+ },
+ {
+  "id": "IRQ13",
+  "seccion": "IRQ",
+  "descripcion": "Team Photo - Iraq"
+ },
+ {
+  "id": "IRQ14",
+  "seccion": "IRQ",
+  "descripcion": "Youssef Amyn - Iraq"
+ },
+ {
+  "id": "IRQ15",
+  "seccion": "IRQ",
+  "descripcion": "Aimar Sher - Iraq"
+ },
+ {
+  "id": "IRQ16",
+  "seccion": "IRQ",
+  "descripcion": "Marko Farji - Iraq"
+ },
+ {
+  "id": "IRQ17",
+  "seccion": "IRQ",
+  "descripcion": "Osama Rashid - Iraq"
+ },
+ {
+  "id": "IRQ18",
+  "seccion": "IRQ",
+  "descripcion": "Ali Al-Hamadi - Iraq"
+ },
+ {
+  "id": "IRQ19",
+  "seccion": "IRQ",
+  "descripcion": "Aymen Hussein - Iraq"
+ },
+ {
+  "id": "IRQ20",
+  "seccion": "IRQ",
+  "descripcion": "Mohanad Ali - Iraq"
+ },
+ {
+  "id": "NOR1",
+  "seccion": "NOR",
+  "descripcion": "Team Logo - Norway FOIL"
+ },
+ {
+  "id": "NOR2",
+  "seccion": "NOR",
+  "descripcion": "Orjan Nyland - Norway"
+ },
+ {
+  "id": "NOR3",
+  "seccion": "NOR",
+  "descripcion": "Julian Ryerson - Norway"
+ },
+ {
+  "id": "NOR4",
+  "seccion": "NOR",
+  "descripcion": "Leo Ostigård - Norway"
+ },
+ {
+  "id": "NOR5",
+  "seccion": "NOR",
+  "descripcion": "Kristoffer Vassbakk Ajer - Norway"
+ },
+ {
+  "id": "NOR6",
+  "seccion": "NOR",
+  "descripcion": "Marcus Holmgren Pedersen - Norway"
+ },
+ {
+  "id": "NOR7",
+  "seccion": "NOR",
+  "descripcion": "David Møller Wolfe - Norway"
+ },
+ {
+  "id": "NOR8",
+  "seccion": "NOR",
+  "descripcion": "Torbjørn Heggem - Norway"
+ },
+ {
+  "id": "NOR9",
+  "seccion": "NOR",
+  "descripcion": "Morten Thorsby - Norway"
+ },
+ {
+  "id": "NOR10",
+  "seccion": "NOR",
+  "descripcion": "Martin Ødegaard - Norway"
+ },
+ {
+  "id": "NOR11",
+  "seccion": "NOR",
+  "descripcion": "Sander Berge - Norway"
+ },
+ {
+  "id": "NOR12",
+  "seccion": "NOR",
+  "descripcion": "Andreas Schjelderup - Norway"
+ },
+ {
+  "id": "NOR13",
+  "seccion": "NOR",
+  "descripcion": "Team Photo - Norway"
+ },
+ {
+  "id": "NOR14",
+  "seccion": "NOR",
+  "descripcion": "Patrick Berg - Norway"
+ },
+ {
+  "id": "NOR15",
+  "seccion": "NOR",
+  "descripcion": "Erling Haaland - Norway"
+ },
+ {
+  "id": "NOR16",
+  "seccion": "NOR",
+  "descripcion": "Alexander Sørloth - Norway"
+ },
+ {
+  "id": "NOR17",
+  "seccion": "NOR",
+  "descripcion": "Aron Dønnum - Norway"
+ },
+ {
+  "id": "NOR18",
+  "seccion": "NOR",
+  "descripcion": "Jorgen Strand Larsen - Norway"
+ },
+ {
+  "id": "NOR19",
+  "seccion": "NOR",
+  "descripcion": "Antonio Nusa - Norway"
+ },
+ {
+  "id": "NOR20",
+  "seccion": "NOR",
+  "descripcion": "Oscar Bobb - Norway"
+ },
+ {
+  "id": "ARG1",
+  "seccion": "ARG",
+  "descripcion": "Team Logo - Argentina FOIL"
+ },
+ {
+  "id": "ARG2",
+  "seccion": "ARG",
+  "descripcion": "Emiliano Martinez - Argentina"
+ },
+ {
+  "id": "ARG3",
+  "seccion": "ARG",
+  "descripcion": "Nahuel Molina - Argentina"
+ },
+ {
+  "id": "ARG4",
+  "seccion": "ARG",
+  "descripcion": "Cristian Romero - Argentina"
+ },
+ {
+  "id": "ARG5",
+  "seccion": "ARG",
+  "descripcion": "Nicolas Otamendi - Argentina"
+ },
+ {
+  "id": "ARG6",
+  "seccion": "ARG",
+  "descripcion": "Nicolas Tagliafico - Argentina"
+ },
+ {
+  "id": "ARG7",
+  "seccion": "ARG",
+  "descripcion": "Leonardo Balerdi - Argentina"
+ },
+ {
+  "id": "ARG8",
+  "seccion": "ARG",
+  "descripcion": "Enzo Fernandez - Argentina"
+ },
+ {
+  "id": "ARG9",
+  "seccion": "ARG",
+  "descripcion": "Alexis Mac Allister - Argentina"
+ },
+ {
+  "id": "ARG10",
+  "seccion": "ARG",
+  "descripcion": "Rodrigo De Paul - Argentina"
+ },
+ {
+  "id": "ARG11",
+  "seccion": "ARG",
+  "descripcion": "Exequiel Palacios - Argentina"
+ },
+ {
+  "id": "ARG12",
+  "seccion": "ARG",
+  "descripcion": "Leandro Paredes - Argentina"
+ },
+ {
+  "id": "ARG13",
+  "seccion": "ARG",
+  "descripcion": "Team Photo - Argentina"
+ },
+ {
+  "id": "ARG14",
+  "seccion": "ARG",
+  "descripcion": "Nico Paz - Argentina"
+ },
+ {
+  "id": "ARG15",
+  "seccion": "ARG",
+  "descripcion": "Franco Mastantuono - Argentina"
+ },
+ {
+  "id": "ARG16",
+  "seccion": "ARG",
+  "descripcion": "Nico Gonzalez - Argentina"
+ },
+ {
+  "id": "ARG17",
+  "seccion": "ARG",
+  "descripcion": "Lionel Messi - Argentina"
+ },
+ {
+  "id": "ARG18",
+  "seccion": "ARG",
+  "descripcion": "Lautaro Martinez - Argentina"
+ },
+ {
+  "id": "ARG19",
+  "seccion": "ARG",
+  "descripcion": "Julian Alvarez - Argentina"
+ },
+ {
+  "id": "ARG20",
+  "seccion": "ARG",
+  "descripcion": "Giuliano Simeone - Argentina"
+ },
+ {
+  "id": "ALG1",
+  "seccion": "ALG",
+  "descripcion": "Team Logo - Algeria FOIL"
+ },
+ {
+  "id": "ALG2",
+  "seccion": "ALG",
+  "descripcion": "Alexis Guendouz - Algeria"
+ },
+ {
+  "id": "ALG3",
+  "seccion": "ALG",
+  "descripcion": "Ramy Bensebaini - Algeria"
+ },
+ {
+  "id": "ALG4",
+  "seccion": "ALG",
+  "descripcion": "Youcef Atal - Algeria"
+ },
+ {
+  "id": "ALG5",
+  "seccion": "ALG",
+  "descripcion": "Rayan Aït-Nouri - Algeria"
+ },
+ {
+  "id": "ALG6",
+  "seccion": "ALG",
+  "descripcion": "Mohamed Amine Tougai - Algeria"
+ },
+ {
+  "id": "ALG7",
+  "seccion": "ALG",
+  "descripcion": "Aïssa Mandi - Algeria"
+ },
+ {
+  "id": "ALG8",
+  "seccion": "ALG",
+  "descripcion": "Ismael Bennacer - Algeria"
+ },
+ {
+  "id": "ALG9",
+  "seccion": "ALG",
+  "descripcion": "Houssem Aquar - Algeria"
+ },
+ {
+  "id": "ALG10",
+  "seccion": "ALG",
+  "descripcion": "Hicham Boudaoui - Algeria"
+ },
+ {
+  "id": "ALG11",
+  "seccion": "ALG",
+  "descripcion": "Ramiz Zerrouki - Algeria"
+ },
+ {
+  "id": "ALG12",
+  "seccion": "ALG",
+  "descripcion": "Nabil Bentalab - Algeria"
+ },
+ {
+  "id": "ALG13",
+  "seccion": "ALG",
+  "descripcion": "Team Photo - Algeria"
+ },
+ {
+  "id": "ALG14",
+  "seccion": "ALG",
+  "descripcion": "Farés Chaibi - Algeria"
+ },
+ {
+  "id": "ALG15",
+  "seccion": "ALG",
+  "descripcion": "Riyad Mahrez - Algeria"
+ },
+ {
+  "id": "ALG16",
+  "seccion": "ALG",
+  "descripcion": "Said Benrahma - Algeria"
+ },
+ {
+  "id": "ALG17",
+  "seccion": "ALG",
+  "descripcion": "Anis Hadj Moussa - Algeria"
+ },
+ {
+  "id": "ALG18",
+  "seccion": "ALG",
+  "descripcion": "Amine Gouiri - Algeria"
+ },
+ {
+  "id": "ALG19",
+  "seccion": "ALG",
+  "descripcion": "Baghdad Bounedjah - Algeria"
+ },
+ {
+  "id": "ALG20",
+  "seccion": "ALG",
+  "descripcion": "Mohammed Amoura - Algeria"
+ },
+ {
+  "id": "AUT1",
+  "seccion": "AUT",
+  "descripcion": "Team Logo - Austria FOIL"
+ },
+ {
+  "id": "AUT2",
+  "seccion": "AUT",
+  "descripcion": "Alexander Schlager - Austria"
+ },
+ {
+  "id": "AUT3",
+  "seccion": "AUT",
+  "descripcion": "Patrick Pentz - Austria"
+ },
+ {
+  "id": "AUT4",
+  "seccion": "AUT",
+  "descripcion": "David Alaba - Austria"
+ },
+ {
+  "id": "AUT5",
+  "seccion": "AUT",
+  "descripcion": "Kevin Danso - Austria"
+ },
+ {
+  "id": "AUT6",
+  "seccion": "AUT",
+  "descripcion": "Philipp Lienhart - Austria"
+ },
+ {
+  "id": "AUT7",
+  "seccion": "AUT",
+  "descripcion": "Stefan Posch - Austria"
+ },
+ {
+  "id": "AUT8",
+  "seccion": "AUT",
+  "descripcion": "Phillipp Mwene - Austria"
+ },
+ {
+  "id": "AUT9",
+  "seccion": "AUT",
+  "descripcion": "Alexander Prass - Austria"
+ },
+ {
+  "id": "AUT10",
+  "seccion": "AUT",
+  "descripcion": "Xaver Schlager - Austria"
+ },
+ {
+  "id": "AUT11",
+  "seccion": "AUT",
+  "descripcion": "Marcel Sabitzer - Austria"
+ },
+ {
+  "id": "AUT12",
+  "seccion": "AUT",
+  "descripcion": "Konrad Laimer - Austria"
+ },
+ {
+  "id": "AUT13",
+  "seccion": "AUT",
+  "descripcion": "Team Photo - Austria"
+ },
+ {
+  "id": "AUT14",
+  "seccion": "AUT",
+  "descripcion": "Florian Grillitsch - Austria"
+ },
+ {
+  "id": "AUT15",
+  "seccion": "AUT",
+  "descripcion": "Nicolas Seiwald - Austria"
+ },
+ {
+  "id": "AUT16",
+  "seccion": "AUT",
+  "descripcion": "Romano Schmid - Austria"
+ },
+ {
+  "id": "AUT17",
+  "seccion": "AUT",
+  "descripcion": "Patrick Wimmer - Austria"
+ },
+ {
+  "id": "AUT18",
+  "seccion": "AUT",
+  "descripcion": "Christoph Baumgartner - Austria"
+ },
+ {
+  "id": "AUT19",
+  "seccion": "AUT",
+  "descripcion": "Michael Gregoritsch - Austria"
+ },
+ {
+  "id": "AUT20",
+  "seccion": "AUT",
+  "descripcion": "Marko Arnautović - Austria"
+ },
+ {
+  "id": "JOR1",
+  "seccion": "JOR",
+  "descripcion": "Team Logo - Jordan FOIL"
+ },
+ {
+  "id": "JOR2",
+  "seccion": "JOR",
+  "descripcion": "Yazeed Abulaila - Jordan"
+ },
+ {
+  "id": "JOR3",
+  "seccion": "JOR",
+  "descripcion": "Ihsan Haddad - Jordan"
+ },
+ {
+  "id": "JOR4",
+  "seccion": "JOR",
+  "descripcion": "Mohammad Abu Hashish - Jordan"
+ },
+ {
+  "id": "JOR5",
+  "seccion": "JOR",
+  "descripcion": "Yazan Al-Arab - Jordan"
+ },
+ {
+  "id": "JOR6",
+  "seccion": "JOR",
+  "descripcion": "Abdallah Nasib - Jordan"
+ },
+ {
+  "id": "JOR7",
+  "seccion": "JOR",
+  "descripcion": "Saleem Obaid - Jordan"
+ },
+ {
+  "id": "JOR8",
+  "seccion": "JOR",
+  "descripcion": "Mohammad Abualnadi - Jordan"
+ },
+ {
+  "id": "JOR9",
+  "seccion": "JOR",
+  "descripcion": "Ibrahim Saadeh - Jordan"
+ },
+ {
+  "id": "JOR10",
+  "seccion": "JOR",
+  "descripcion": "Nizar Al-Rashdan - Jordan"
+ },
+ {
+  "id": "JOR11",
+  "seccion": "JOR",
+  "descripcion": "Noor Al-Rawabdeh - Jordan"
+ },
+ {
+  "id": "JOR12",
+  "seccion": "JOR",
+  "descripcion": "Mohannad Abu Taha - Jordan"
+ },
+ {
+  "id": "JOR13",
+  "seccion": "JOR",
+  "descripcion": "Team Photo - Jordan"
+ },
+ {
+  "id": "JOR14",
+  "seccion": "JOR",
+  "descripcion": "Amer Jamous - Jordan"
+ },
+ {
+  "id": "JOR15",
+  "seccion": "JOR",
+  "descripcion": "Musa Al-Taamari - Jordan"
+ },
+ {
+  "id": "JOR16",
+  "seccion": "JOR",
+  "descripcion": "Yazan Al-Naimat - Jordan"
+ },
+ {
+  "id": "JOR17",
+  "seccion": "JOR",
+  "descripcion": "Mahmoud Al-Mardi - Jordan"
+ },
+ {
+  "id": "JOR18",
+  "seccion": "JOR",
+  "descripcion": "Ali Olwan - Jordan"
+ },
+ {
+  "id": "JOR19",
+  "seccion": "JOR",
+  "descripcion": "Mohammad Abu Zrayq - Jordan"
+ },
+ {
+  "id": "JOR20",
+  "seccion": "JOR",
+  "descripcion": "Ibrahim Sabra - Jordan"
+ },
+ {
+  "id": "POR1",
+  "seccion": "POR",
+  "descripcion": "Team Logo - Portugal FOIL"
+ },
+ {
+  "id": "POR2",
+  "seccion": "POR",
+  "descripcion": "Diogo Costa - Portugal"
+ },
+ {
+  "id": "POR3",
+  "seccion": "POR",
+  "descripcion": "Jose Sa - Portugal"
+ },
+ {
+  "id": "POR4",
+  "seccion": "POR",
+  "descripcion": "Ruben Dias - Portugal"
+ },
+ {
+  "id": "POR5",
+  "seccion": "POR",
+  "descripcion": "João Cancelo - Portugal"
+ },
+ {
+  "id": "POR6",
+  "seccion": "POR",
+  "descripcion": "Diogo Dalot - Portugal"
+ },
+ {
+  "id": "POR7",
+  "seccion": "POR",
+  "descripcion": "Nuno Mendes - Portugal"
+ },
+ {
+  "id": "POR8",
+  "seccion": "POR",
+  "descripcion": "Gonçalo Inácio - Portugal"
+ },
+ {
+  "id": "POR9",
+  "seccion": "POR",
+  "descripcion": "Bernardo Silva - Portugal"
+ },
+ {
+  "id": "POR10",
+  "seccion": "POR",
+  "descripcion": "Bruno Fernandes - Portugal"
+ },
+ {
+  "id": "POR11",
+  "seccion": "POR",
+  "descripcion": "Ruben Neves - Portugal"
+ },
+ {
+  "id": "POR12",
+  "seccion": "POR",
+  "descripcion": "Vitinha - Portugal"
+ },
+ {
+  "id": "POR13",
+  "seccion": "POR",
+  "descripcion": "Team Photo - Portugal"
+ },
+ {
+  "id": "POR14",
+  "seccion": "POR",
+  "descripcion": "João Neves - Portugal"
+ },
+ {
+  "id": "POR15",
+  "seccion": "POR",
+  "descripcion": "Cristiano Ronaldo - Portugal"
+ },
+ {
+  "id": "POR16",
+  "seccion": "POR",
+  "descripcion": "Francisco Trincao - Portugal"
+ },
+ {
+  "id": "POR17",
+  "seccion": "POR",
+  "descripcion": "João Felix - Portugal"
+ },
+ {
+  "id": "POR18",
+  "seccion": "POR",
+  "descripcion": "Gonçalo Ramos - Portugal"
+ },
+ {
+  "id": "POR19",
+  "seccion": "POR",
+  "descripcion": "Pedro Neto - Portugal"
+ },
+ {
+  "id": "POR20",
+  "seccion": "POR",
+  "descripcion": "Rafael Leão - Portugal"
+ },
+ {
+  "id": "COD1",
+  "seccion": "COD",
+  "descripcion": "Team Logo - Congo DR FOIL"
+ },
+ {
+  "id": "COD2",
+  "seccion": "COD",
+  "descripcion": "Lionel Mpasi - Congo DR"
+ },
+ {
+  "id": "COD3",
+  "seccion": "COD",
+  "descripcion": "Aaron Wan-Bissaka - Congo DR"
+ },
+ {
+  "id": "COD4",
+  "seccion": "COD",
+  "descripcion": "Axel Tuanzebe - Congo DR"
+ },
+ {
+  "id": "COD5",
+  "seccion": "COD",
+  "descripcion": "Arthur Masuaku - Congo DR"
+ },
+ {
+  "id": "COD6",
+  "seccion": "COD",
+  "descripcion": "Chancel Mbemba - Congo DR"
+ },
+ {
+  "id": "COD7",
+  "seccion": "COD",
+  "descripcion": "Joris Kayembe - Congo DR"
+ },
+ {
+  "id": "COD8",
+  "seccion": "COD",
+  "descripcion": "Charles Pickel - Congo DR"
+ },
+ {
+  "id": "COD9",
+  "seccion": "COD",
+  "descripcion": "Ngal'ayel Mukau - Congo DR"
+ },
+ {
+  "id": "COD10",
+  "seccion": "COD",
+  "descripcion": "Edo Kayembe - Congo DR"
+ },
+ {
+  "id": "COD11",
+  "seccion": "COD",
+  "descripcion": "Samuel Moutoussamy - Congo DR"
+ },
+ {
+  "id": "COD12",
+  "seccion": "COD",
+  "descripcion": "Noah Sadiki - Congo DR"
+ },
+ {
+  "id": "COD13",
+  "seccion": "COD",
+  "descripcion": "Team Photo - Congo DR"
+ },
+ {
+  "id": "COD14",
+  "seccion": "COD",
+  "descripcion": "Théo Bongonda - Congo DR"
+ },
+ {
+  "id": "COD15",
+  "seccion": "COD",
+  "descripcion": "Meschak Elia - Congo DR"
+ },
+ {
+  "id": "COD16",
+  "seccion": "COD",
+  "descripcion": "Yoane Wissa - Congo DR"
+ },
+ {
+  "id": "COD17",
+  "seccion": "COD",
+  "descripcion": "Brian Cipenga - Congo DR"
+ },
+ {
+  "id": "COD18",
+  "seccion": "COD",
+  "descripcion": "Fiston Mayele - Congo DR"
+ },
+ {
+  "id": "COD19",
+  "seccion": "COD",
+  "descripcion": "Cédric Bakambu - Congo DR"
+ },
+ {
+  "id": "COD20",
+  "seccion": "COD",
+  "descripcion": "Nathanaël Mbuku - Congo DR"
+ },
+ {
+  "id": "UZB1",
+  "seccion": "UZB",
+  "descripcion": "Team Logo - Uzbekistan FOIL"
+ },
+ {
+  "id": "UZB2",
+  "seccion": "UZB",
+  "descripcion": "Utkir Yusupov - Uzbekistan"
+ },
+ {
+  "id": "UZB3",
+  "seccion": "UZB",
+  "descripcion": "Farrukh Savfiev - Uzbekistan"
+ },
+ {
+  "id": "UZB4",
+  "seccion": "UZB",
+  "descripcion": "Sherzod Nasrullaev - Uzbekistan"
+ },
+ {
+  "id": "UZB5",
+  "seccion": "UZB",
+  "descripcion": "Umar Eshmurodov - Uzbekistan"
+ },
+ {
+  "id": "UZB6",
+  "seccion": "UZB",
+  "descripcion": "Husniddin Aliqulov - Uzbekistan"
+ },
+ {
+  "id": "UZB7",
+  "seccion": "UZB",
+  "descripcion": "Rustamjon Ashurmatov - Uzbekistan"
+ },
+ {
+  "id": "UZB8",
+  "seccion": "UZB",
+  "descripcion": "Khojiakbar Alijonov - Uzbekistan"
+ },
+ {
+  "id": "UZB9",
+  "seccion": "UZB",
+  "descripcion": "Abdukodir Khusanov - Uzbekistan"
+ },
+ {
+  "id": "UZB10",
+  "seccion": "UZB",
+  "descripcion": "Odiljon Hamrobekov - Uzbekistan"
+ },
+ {
+  "id": "UZB11",
+  "seccion": "UZB",
+  "descripcion": "Otabek Shukurov - Uzbekistan"
+ },
+ {
+  "id": "UZB12",
+  "seccion": "UZB",
+  "descripcion": "Jamshid Iskanderov - Uzbekistan"
+ },
+ {
+  "id": "UZB13",
+  "seccion": "UZB",
+  "descripcion": "Team Photo - Uzbekistan"
+ },
+ {
+  "id": "UZB14",
+  "seccion": "UZB",
+  "descripcion": "Azizbek Turgunboev - Uzbekistan"
+ },
+ {
+  "id": "UZB15",
+  "seccion": "UZB",
+  "descripcion": "Khojimat Erkinov - Uzbekistan"
+ },
+ {
+  "id": "UZB16",
+  "seccion": "UZB",
+  "descripcion": "Eldor Shomurodov - Uzbekistan"
+ },
+ {
+  "id": "UZB17",
+  "seccion": "UZB",
+  "descripcion": "Oston Urunov - Uzbekistan"
+ },
+ {
+  "id": "UZB18",
+  "seccion": "UZB",
+  "descripcion": "Jaloliddin Masharipov - Uzbekistan"
+ },
+ {
+  "id": "UZB19",
+  "seccion": "UZB",
+  "descripcion": "Igor Sergeev - Uzbekistan"
+ },
+ {
+  "id": "UZB20",
+  "seccion": "UZB",
+  "descripcion": "Abbosbek Fayzullaev - Uzbekistan"
+ },
+ {
+  "id": "COL1",
+  "seccion": "COL",
+  "descripcion": "Team Logo - Colombia FOIL"
+ },
+ {
+  "id": "COL2",
+  "seccion": "COL",
+  "descripcion": "Camilo Vargas - Colombia"
+ },
+ {
+  "id": "COL3",
+  "seccion": "COL",
+  "descripcion": "David Ospina - Colombia"
+ },
+ {
+  "id": "COL4",
+  "seccion": "COL",
+  "descripcion": "Dávinson Sánchez - Colombia"
+ },
+ {
+  "id": "COL5",
+  "seccion": "COL",
+  "descripcion": "Yerry Mina - Colombia"
+ },
+ {
+  "id": "COL6",
+  "seccion": "COL",
+  "descripcion": "Daniel Munoz - Colombia"
+ },
+ {
+  "id": "COL7",
+  "seccion": "COL",
+  "descripcion": "Johan Mojica - Colombia"
+ },
+ {
+  "id": "COL8",
+  "seccion": "COL",
+  "descripcion": "Jhon Lucumí - Colombia"
+ },
+ {
+  "id": "COL9",
+  "seccion": "COL",
+  "descripcion": "Santiago Arias - Colombia"
+ },
+ {
+  "id": "COL10",
+  "seccion": "COL",
+  "descripcion": "Jefferson Lerma - Colombia"
+ },
+ {
+  "id": "COL11",
+  "seccion": "COL",
+  "descripcion": "Kevin Castaño - Colombia"
+ },
+ {
+  "id": "COL12",
+  "seccion": "COL",
+  "descripcion": "Richard Rios - Colombia"
+ },
+ {
+  "id": "COL13",
+  "seccion": "COL",
+  "descripcion": "Team Photo - Colombia"
+ },
+ {
+  "id": "COL14",
+  "seccion": "COL",
+  "descripcion": "James Rodriguez - Colombia"
+ },
+ {
+  "id": "COL15",
+  "seccion": "COL",
+  "descripcion": "Juan Fernando Quintero - Colombia"
+ },
+ {
+  "id": "COL16",
+  "seccion": "COL",
+  "descripcion": "Jorge Carrascal - Colombia"
+ },
+ {
+  "id": "COL17",
+  "seccion": "COL",
+  "descripcion": "Jon Arias - Colombia"
+ },
+ {
+  "id": "COL18",
+  "seccion": "COL",
+  "descripcion": "Jhon Cordova - Colombia"
+ },
+ {
+  "id": "COL19",
+  "seccion": "COL",
+  "descripcion": "Luis Suarez - Colombia"
+ },
+ {
+  "id": "COL20",
+  "seccion": "COL",
+  "descripcion": "Luis Diaz - Colombia"
+ },
+ {
+  "id": "ENG1",
+  "seccion": "ENG",
+  "descripcion": "Team Logo - England FOIL"
+ },
+ {
+  "id": "ENG2",
+  "seccion": "ENG",
+  "descripcion": "Jordan Pickford - England"
+ },
+ {
+  "id": "ENG3",
+  "seccion": "ENG",
+  "descripcion": "John Stones - England"
+ },
+ {
+  "id": "ENG4",
+  "seccion": "ENG",
+  "descripcion": "Marc Guéhi - England"
+ },
+ {
+  "id": "ENG5",
+  "seccion": "ENG",
+  "descripcion": "Ezri Konsa - England"
+ },
+ {
+  "id": "ENG6",
+  "seccion": "ENG",
+  "descripcion": "Trent Alexander-Arnold - England"
+ },
+ {
+  "id": "ENG7",
+  "seccion": "ENG",
+  "descripcion": "Reece James - England"
+ },
+ {
+  "id": "ENG8",
+  "seccion": "ENG",
+  "descripcion": "Dan Burn - England"
+ },
+ {
+  "id": "ENG9",
+  "seccion": "ENG",
+  "descripcion": "Jordan Henderson - England"
+ },
+ {
+  "id": "ENG10",
+  "seccion": "ENG",
+  "descripcion": "Declan Rice - England"
+ },
+ {
+  "id": "ENG11",
+  "seccion": "ENG",
+  "descripcion": "Jude Bellingham - England"
+ },
+ {
+  "id": "ENG12",
+  "seccion": "ENG",
+  "descripcion": "Cole Palmer - England"
+ },
+ {
+  "id": "ENG13",
+  "seccion": "ENG",
+  "descripcion": "Team Photo - England"
+ },
+ {
+  "id": "ENG14",
+  "seccion": "ENG",
+  "descripcion": "Morgan Rogers - England"
+ },
+ {
+  "id": "ENG15",
+  "seccion": "ENG",
+  "descripcion": "Anthony Gordon - England"
+ },
+ {
+  "id": "ENG16",
+  "seccion": "ENG",
+  "descripcion": "Phil Foden - England"
+ },
+ {
+  "id": "ENG17",
+  "seccion": "ENG",
+  "descripcion": "Bukayo Saka - England"
+ },
+ {
+  "id": "ENG18",
+  "seccion": "ENG",
+  "descripcion": "Harry Kane - England"
+ },
+ {
+  "id": "ENG19",
+  "seccion": "ENG",
+  "descripcion": "Marcus Rashford - England"
+ },
+ {
+  "id": "ENG20",
+  "seccion": "ENG",
+  "descripcion": "Ollie Watkins - England"
+ },
+ {
+  "id": "CRO1",
+  "seccion": "CRO",
+  "descripcion": "Team Logo - Croatia FOIL"
+ },
+ {
+  "id": "CRO2",
+  "seccion": "CRO",
+  "descripcion": "Dominik Livaković - Croatia"
+ },
+ {
+  "id": "CRO3",
+  "seccion": "CRO",
+  "descripcion": "Duje Caleta-Car - Croatia"
+ },
+ {
+  "id": "CRO4",
+  "seccion": "CRO",
+  "descripcion": "Josko Gvardiol - Croatia"
+ },
+ {
+  "id": "CRO5",
+  "seccion": "CRO",
+  "descripcion": "Josip Stanišić - Croatia"
+ },
+ {
+  "id": "CRO6",
+  "seccion": "CRO",
+  "descripcion": "Luka Vušković - Croatia"
+ },
+ {
+  "id": "CRO7",
+  "seccion": "CRO",
+  "descripcion": "Josip Sutalo - Croatia"
+ },
+ {
+  "id": "CRO8",
+  "seccion": "CRO",
+  "descripcion": "Kristijan Jakic - Croatia"
+ },
+ {
+  "id": "CRO9",
+  "seccion": "CRO",
+  "descripcion": "Luka Modrić - Croatia"
+ },
+ {
+  "id": "CRO10",
+  "seccion": "CRO",
+  "descripcion": "Mateo Kovacic - Croatia"
+ },
+ {
+  "id": "CRO11",
+  "seccion": "CRO",
+  "descripcion": "Martin Baturina - Croatia"
+ },
+ {
+  "id": "CRO12",
+  "seccion": "CRO",
+  "descripcion": "Lovro Majer - Croatia"
+ },
+ {
+  "id": "CRO13",
+  "seccion": "CRO",
+  "descripcion": "Team Photo - Croatia"
+ },
+ {
+  "id": "CRO14",
+  "seccion": "CRO",
+  "descripcion": "Mario Pasalic - Croatia"
+ },
+ {
+  "id": "CRO15",
+  "seccion": "CRO",
+  "descripcion": "Petar Sucic - Croatia"
+ },
+ {
+  "id": "CRO16",
+  "seccion": "CRO",
+  "descripcion": "Ivan Perišić - Croatia"
+ },
+ {
+  "id": "CRO17",
+  "seccion": "CRO",
+  "descripcion": "Marco Pasalic - Croatia"
+ },
+ {
+  "id": "CRO18",
+  "seccion": "CRO",
+  "descripcion": "Ante Budimir - Croatia"
+ },
+ {
+  "id": "CRO19",
+  "seccion": "CRO",
+  "descripcion": "Andrej Kramarić - Croatia"
+ },
+ {
+  "id": "CRO20",
+  "seccion": "CRO",
+  "descripcion": "Franjo Ivanovic - Croatia"
+ },
+ {
+  "id": "GHA1",
+  "seccion": "GHA",
+  "descripcion": "Team Logo - Ghana FOIL"
+ },
+ {
+  "id": "GHA2",
+  "seccion": "GHA",
+  "descripcion": "Lawrence Ati Zigi - Ghana"
+ },
+ {
+  "id": "GHA3",
+  "seccion": "GHA",
+  "descripcion": "Tariq Lamptey - Ghana"
+ },
+ {
+  "id": "GHA4",
+  "seccion": "GHA",
+  "descripcion": "Mohammed Salisu - Ghana"
+ },
+ {
+  "id": "GHA5",
+  "seccion": "GHA",
+  "descripcion": "Alidu Seidu - Ghana"
+ },
+ {
+  "id": "GHA6",
+  "seccion": "GHA",
+  "descripcion": "Alexander Djiku - Ghana"
+ },
+ {
+  "id": "GHA7",
+  "seccion": "GHA",
+  "descripcion": "Gideon Mensah - Ghana"
+ },
+ {
+  "id": "GHA8",
+  "seccion": "GHA",
+  "descripcion": "Caleb Yirenkyi - Ghana"
+ },
+ {
+  "id": "GHA9",
+  "seccion": "GHA",
+  "descripcion": "Abdul Issahaku Fatawu - Ghana"
+ },
+ {
+  "id": "GHA10",
+  "seccion": "GHA",
+  "descripcion": "Thomas Partey - Ghana"
+ },
+ {
+  "id": "GHA11",
+  "seccion": "GHA",
+  "descripcion": "Salis Abdul Samed - Ghana"
+ },
+ {
+  "id": "GHA12",
+  "seccion": "GHA",
+  "descripcion": "Kamaldeen Sulemana - Ghana"
+ },
+ {
+  "id": "GHA13",
+  "seccion": "GHA",
+  "descripcion": "Team Photo - Ghana"
+ },
+ {
+  "id": "GHA14",
+  "seccion": "GHA",
+  "descripcion": "Mohammed Kudus - Ghana"
+ },
+ {
+  "id": "GHA15",
+  "seccion": "GHA",
+  "descripcion": "Inaki Williams - Ghana"
+ },
+ {
+  "id": "GHA16",
+  "seccion": "GHA",
+  "descripcion": "Jordan Ayew - Ghana"
+ },
+ {
+  "id": "GHA17",
+  "seccion": "GHA",
+  "descripcion": "Andrew Ayew - Ghana"
+ },
+ {
+  "id": "GHA18",
+  "seccion": "GHA",
+  "descripcion": "Joseph Paintsil - Ghana"
+ },
+ {
+  "id": "GHA19",
+  "seccion": "GHA",
+  "descripcion": "Osman Bukari - Ghana"
+ },
+ {
+  "id": "GHA20",
+  "seccion": "GHA",
+  "descripcion": "Antoine Semenyo - Ghana"
+ },
+ {
+  "id": "PAN1",
+  "seccion": "PAN",
+  "descripcion": "Team Logo - Panama FOIL"
+ },
+ {
+  "id": "PAN2",
+  "seccion": "PAN",
+  "descripcion": "Orlando Mosquera - Panama"
+ },
+ {
+  "id": "PAN3",
+  "seccion": "PAN",
+  "descripcion": "Luis Mejia - Panama"
+ },
+ {
+  "id": "PAN4",
+  "seccion": "PAN",
+  "descripcion": "Fidel Escobar - Panama"
+ },
+ {
+  "id": "PAN5",
+  "seccion": "PAN",
+  "descripcion": "Andres Andrade - Panama"
+ },
+ {
+  "id": "PAN6",
+  "seccion": "PAN",
+  "descripcion": "Michael Amir Murillo - Panama"
+ },
+ {
+  "id": "PAN7",
+  "seccion": "PAN",
+  "descripcion": "Eric Davis - Panama"
+ },
+ {
+  "id": "PAN8",
+  "seccion": "PAN",
+  "descripcion": "Jose Cordoba - Panama"
+ },
+ {
+  "id": "PAN9",
+  "seccion": "PAN",
+  "descripcion": "Cesar Blackman - Panama"
+ },
+ {
+  "id": "PAN10",
+  "seccion": "PAN",
+  "descripcion": "Cristian Martinez - Panama"
+ },
+ {
+  "id": "PAN11",
+  "seccion": "PAN",
+  "descripcion": "Aníbal Godoy - Panama"
+ },
+ {
+  "id": "PAN12",
+  "seccion": "PAN",
+  "descripcion": "Adalberto Carrasquilla - Panama"
+ },
+ {
+  "id": "PAN13",
+  "seccion": "PAN",
+  "descripcion": "Team Photo - Panama"
+ },
+ {
+  "id": "PAN14",
+  "seccion": "PAN",
+  "descripcion": "Édgar Bárcenas - Panama"
+ },
+ {
+  "id": "PAN15",
+  "seccion": "PAN",
+  "descripcion": "Carlos Harvey - Panama"
+ },
+ {
+  "id": "PAN16",
+  "seccion": "PAN",
+  "descripcion": "Ismael Díaz - Panama"
+ },
+ {
+  "id": "PAN17",
+  "seccion": "PAN",
+  "descripcion": "Jose Fajardo - Panama"
+ },
+ {
+  "id": "PAN18",
+  "seccion": "PAN",
+  "descripcion": "Cecilio Waterman - Panama"
+ },
+ {
+  "id": "PAN19",
+  "seccion": "PAN",
+  "descripcion": "Jose Luiz Rodriguez - Panama"
+ },
+ {
+  "id": "PAN20",
+  "seccion": "PAN",
+  "descripcion": "Alberto Quintero - Panama"
+ },
+ {
+  "id": "FWC9",
+  "seccion": "FIFA Museum",
+  "descripcion": "Italy 1934 - FIFA Museum FOIL"
+ },
+ {
+  "id": "FWC10",
+  "seccion": "FIFA Museum",
+  "descripcion": "Uruguay 1950 - FIFA Museum FOIL"
+ },
+ {
+  "id": "FWC11",
+  "seccion": "FIFA Museum",
+  "descripcion": "West Germany 1954 - FIFA Museum FOIL"
+ },
+ {
+  "id": "FWC12",
+  "seccion": "FIFA Museum",
+  "descripcion": "Brazil 1962 - FIFA Museum FOIL"
+ },
+ {
+  "id": "FWC13",
+  "seccion": "FIFA Museum",
+  "descripcion": "West Germany 1974 - FIFA Museum FOIL"
+ },
+ {
+  "id": "FWC14",
+  "seccion": "FIFA Museum",
+  "descripcion": "Argentina 1986 - FIFA Museum FOIL"
+ },
+ {
+  "id": "FWC15",
+  "seccion": "FIFA Museum",
+  "descripcion": "Brazil 1994 - FIFA Museum FOIL"
+ },
+ {
+  "id": "FWC16",
+  "seccion": "FIFA Museum",
+  "descripcion": "Brazil 2002 - FIFA Museum FOIL"
+ },
+ {
+  "id": "FWC17",
+  "seccion": "FIFA Museum",
+  "descripcion": "Italy 2006 - FIFA Museum FOIL"
+ },
+ {
+  "id": "FWC18",
+  "seccion": "FIFA Museum",
+  "descripcion": "Germany 2014 - FIFA Museum FOIL"
+ }
+]

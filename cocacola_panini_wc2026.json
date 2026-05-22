@@ -1,0 +1,16 @@
+[
+  { "id": "CC1", "seccion": "Coca-Cola", "descripcion": "Lamine Yamal" },
+  { "id": "CC2", "seccion": "Coca-Cola", "descripcion": "Federico Valverde" },
+  { "id": "CC3", "seccion": "Coca-Cola", "descripcion": "Lautaro Martínez" },
+  { "id": "CC4", "seccion": "Coca-Cola", "descripcion": "Gabriel Magalhães" },
+  { "id": "CC5", "seccion": "Coca-Cola", "descripcion": "Harry Kane" },
+  { "id": "CC6", "seccion": "Coca-Cola", "descripcion": "Joško Gvardiol" },
+  { "id": "CC7", "seccion": "Coca-Cola", "descripcion": "Alphonso Davies" },
+  { "id": "CC8", "seccion": "Coca-Cola", "descripcion": "Joshua Kimmich" },
+  { "id": "CC9", "seccion": "Coca-Cola", "descripcion": "Santiago Giménez" },
+  { "id": "CC10", "seccion": "Coca-Cola", "descripcion": "Virgil van Dijk" },
+  { "id": "CC11", "seccion": "Coca-Cola", "descripcion": "Emiliano Martínez" },
+  { "id": "CC12", "seccion": "Coca-Cola", "descripcion": "Jefferson Lerma" },
+  { "id": "CC13", "seccion": "Coca-Cola", "descripcion": "Raúl Jiménez" },
+  { "id": "CC14", "seccion": "Coca-Cola", "descripcion": "Enner Valencia" }
+]
