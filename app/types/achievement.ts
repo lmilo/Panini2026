@@ -1,4 +1,4 @@
-export type AchievementCondition = 'stickers_count' | 'team_complete' | 'duplicates_count' | 'percentage'
+export type AchievementCondition = 'stickers_count' | 'team_complete' | 'duplicates_count' | 'percentage' | 'streak_days' | 'unique_duplicates'
 
 export interface AchievementDefinition {
   id: string

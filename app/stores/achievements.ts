@@ -16,9 +16,45 @@ const DEFINITIONS: AchievementDefinition[] = [
   { id: 'team_complete', title: 'Equipo completo', description: 'Completaste todas las láminas de un equipo', icon: '🏅', condition: 'team_complete', threshold: 1 },
   { id: 'first_duplicate', title: 'Primera repetida', description: 'Registraste tu primera lámina repetida', icon: '🔄', condition: 'duplicates_count', threshold: 1 },
   { id: 'duplicates_10', title: 'Lleno de repetidas', description: 'Acumulaste 10 láminas repetidas', icon: '📚', condition: 'duplicates_count', threshold: 10 },
+  { id: 'stickers_750', title: 'La recta final', description: 'Tienes 750 láminas', icon: '🚀', condition: 'stickers_count', threshold: 750 },
+  { id: 'streak_3', title: 'Racha imparable', description: 'Marcaste láminas 3 días seguidos', icon: '🔥', condition: 'streak_days', threshold: 3 },
+  { id: 'unique_duplicates_25', title: 'Para intercambiar', description: 'Tienes 25 láminas distintas repetidas', icon: '🤝', condition: 'unique_duplicates', threshold: 25 },
 ]
 
 const STORAGE_KEY = 'panini2026:achievements'
+const ACTIVITY_KEY = 'panini2026:activity'
+
+function getTodayStr() {
+  return new Date().toISOString().slice(0, 10)
+}
+
+function recordActivity() {
+  if (!import.meta.client) return
+  try {
+    const raw = localStorage.getItem(ACTIVITY_KEY)
+    const dates: string[] = raw ? JSON.parse(raw) : []
+    const today = getTodayStr()
+    if (!dates.includes(today)) {
+      dates.push(today)
+      localStorage.setItem(ACTIVITY_KEY, JSON.stringify(dates.sort().slice(-30)))
+    }
+  } catch {}
+}
+
+function getMaxStreak(): number {
+  if (!import.meta.client) return 0
+  try {
+    const dates: string[] = JSON.parse(localStorage.getItem(ACTIVITY_KEY) ?? '[]').sort()
+    if (dates.length === 0) return 0
+    let max = 1, current = 1
+    for (let i = 1; i < dates.length; i++) {
+      const diff = (new Date(dates[i]).getTime() - new Date(dates[i - 1]).getTime()) / 86400000
+      current = diff === 1 ? current + 1 : 1
+      max = Math.max(max, current)
+    }
+    return max
+  } catch { return 0 }
+}
 
 export const useAchievementsStore = defineStore('achievements', () => {
   const states = ref<Record<string, AchievementState>>({})
@@ -49,10 +85,13 @@ export const useAchievementsStore = defineStore('achievements', () => {
   function evaluate(stickers: StickerWithStatus[]) {
     if (stickers.length === 0) return
 
+    recordActivity()
+
     const tengoCount = stickers.filter(s => s.tengo).length
     const total = stickers.length
     const pct = (tengoCount / total) * 100
     const duplicatesCount = stickers.filter(s => s.repetidas > 0).length
+    const streak = getMaxStreak()
 
     const sections = [...new Set(stickers.map(s => s.seccion))]
     const completedTeams = sections.filter(sec => {
@@ -81,6 +120,12 @@ export const useAchievementsStore = defineStore('achievements', () => {
         progress = completedTeams.length
         unlocked = completedTeams.length >= def.threshold
       } else if (def.condition === 'duplicates_count') {
+        progress = duplicatesCount
+        unlocked = duplicatesCount >= def.threshold
+      } else if (def.condition === 'streak_days') {
+        progress = streak
+        unlocked = streak >= def.threshold
+      } else if (def.condition === 'unique_duplicates') {
         progress = duplicatesCount
         unlocked = duplicatesCount >= def.threshold
       }
