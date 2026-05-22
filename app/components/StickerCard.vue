@@ -21,13 +21,28 @@ const badgeClass = computed(() => {
   if (props.sticker.tengo) return 'bg-green-100 dark:bg-green-900 text-green-700 dark:text-green-300'
   return 'bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400'
 })
+
+const confirming = ref(false)
+
+function handleClick() {
+  if (props.sticker.tengo) {
+    confirming.value = true
+  } else {
+    emit('toggleTengo', props.sticker.id)
+  }
+}
+
+function confirmUnmark() {
+  confirming.value = false
+  emit('toggleTengo', props.sticker.id)
+}
 </script>
 
 <template>
   <div
     class="relative flex flex-col items-center gap-1 rounded-lg border-2 p-2 transition-all duration-150 cursor-pointer select-none"
     :class="cardClass"
-    @click="emit('toggleTengo', sticker.id)"
+    @click="handleClick"
   >
     <span class="text-xs font-bold" :class="badgeClass">
       {{ sticker.id }}
@@ -38,7 +53,7 @@ const badgeClass = computed(() => {
 
     <!-- Repetidas input -->
     <div
-      v-if="sticker.tengo"
+      v-if="sticker.tengo && !confirming"
       class="mt-1 flex items-center gap-1"
       @click.stop
     >
@@ -51,6 +66,22 @@ const badgeClass = computed(() => {
         class="w-5 h-5 rounded text-xs font-bold bg-gray-200 dark:bg-gray-600 hover:bg-gray-300 dark:hover:bg-gray-500 flex items-center justify-center text-gray-700 dark:text-gray-200"
         @click="emit('updateRepetidas', sticker.id, sticker.repetidas + 1)"
       >+</button>
+    </div>
+
+    <!-- Unmark confirmation -->
+    <div
+      v-if="confirming"
+      class="mt-1 flex items-center gap-1"
+      @click.stop
+    >
+      <button
+        class="rounded px-1.5 py-0.5 text-[10px] font-bold bg-red-100 dark:bg-red-900 text-red-700 dark:text-red-300 hover:bg-red-200"
+        @click="confirmUnmark"
+      >✓ Sí</button>
+      <button
+        class="rounded px-1.5 py-0.5 text-[10px] font-bold bg-gray-100 dark:bg-gray-600 text-gray-600 dark:text-gray-300 hover:bg-gray-200"
+        @click="confirming = false"
+      >✕</button>
     </div>
   </div>
 </template>
