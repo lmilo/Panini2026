@@ -1,32 +1,92 @@
-# Panini FIFA World Cup 2026
+# 🏆 Panini FIFA World Cup 2026 — Album Tracker
 
-Album tracker personal. 993 láminas (979 Panini + 14 Coca-Cola). Marca las que tienes, registra repetidas y exporta CSV de faltantes/repetidas. Google Sheets actúa como base de datos.
+App personal para gestionar mi álbum **Panini FIFA World Cup 2026**: 993 láminas en total (979 Panini + 14 Coca-Cola). Marca las que tienes, registra repetidas, simula sobres, exporta CSV de faltantes/repetidas y compáralas con otros coleccionistas. **Google Sheets actúa como base de datos** (sin servidor propio).
 
-## Setup
+PWA instalable en móvil con soporte offline.
+
+---
+
+## ✨ Funcionalidades
+
+- ✅ **Click en lámina** → marca como obtenida (verde).
+- ➕➖ **Contador de repetidas** por lámina (naranja).
+- 🔍 **Filtro por sección** (país / categoría).
+- 🔀 **Vista Grid / Tabla** intercambiable.
+- 🎁 **Simulador de sobres** para estimar cuántos faltan.
+- 🤝 **Matches** — calcula intercambios óptimos con otros coleccionistas.
+- 🏅 **Logros / Achievements** con notificaciones (toast).
+- 📥 **Importación masiva** (BulkImport).
+- 📤 **Exportar faltantes y repetidas** en CSV.
+- 📱 **PWA** instalable, offline-first vía Workbox.
+
+---
+
+## 🛠️ Stack
+
+| Capa | Tecnología |
+|---|---|
+| **Framework** | Nuxt 4 + Vue 3 |
+| **Estado** | Pinia 3 (`@pinia/nuxt`) |
+| **Estilos** | Tailwind CSS (`@nuxtjs/tailwindcss`) |
+| **PWA** | `@vite-pwa/nuxt` + Workbox |
+| **Datos** | Google Sheets API (`googleapis`) |
+| **CSV** | `papaparse` |
+| **Package manager** | **pnpm** |
+
+---
+
+## 📂 Estructura
+
+```
+app/
+├── app/                         # frontend Nuxt
+│   ├── app.vue
+│   ├── pages/index.vue
+│   ├── components/              # AlbumGrid, AlbumTable, StickerCard, PackSimulator,
+│   │                            # MatchesStrip, AchievementsList, BulkImportModal, ...
+│   ├── composables/
+│   ├── stores/achievements.ts
+│   ├── types/
+│   └── utils/
+├── server/
+│   ├── api/                     # endpoints Nitro
+│   │   ├── init.post.ts         # carga inicial de las 993 láminas en Sheets
+│   │   ├── stickers.get.ts      # leer catálogo + colección
+│   │   ├── sticker.put.ts       # actualizar una lámina
+│   │   ├── bulk.put.ts          # actualización masiva
+│   │   ├── matches.get.ts       # cálculo de intercambios
+│   │   ├── export.get.ts        # CSV de faltantes / repetidas
+│   │   └── migrate.post.ts
+│   └── utils/                   # cliente de Sheets, helpers
+├── public/                      # iconos PWA, assets
+├── nuxt.config.ts
+└── package.json
+```
+
+---
+
+## 🚀 Setup
 
 ### 1. Configurar Google Cloud
 
-1. Ve a [console.cloud.google.com](https://console.cloud.google.com) y crea un proyecto nuevo (ej: `panini-2026`)
-2. En el menú lateral: **APIs y servicios → Biblioteca** → busca **Google Sheets API** → habilítala
-3. En el menú lateral: **APIs y servicios → Credenciales** → **Crear credenciales → Cuenta de servicio**
-   - Dale un nombre (ej: `panini-service`)
-   - En la pestaña **Claves** de la service account: **Agregar clave → Crear clave nueva → JSON** → se descarga automáticamente
-4. Del JSON descargado, copia:
-   - `client_email` → será `GOOGLE_SERVICE_ACCOUNT_EMAIL`
-   - `private_key` → será `GOOGLE_PRIVATE_KEY`
+1. Crea un proyecto en [console.cloud.google.com](https://console.cloud.google.com) (ej. `panini-2026`).
+2. **APIs y servicios → Biblioteca** → habilita **Google Sheets API**.
+3. **Credenciales → Crear credenciales → Cuenta de servicio**.
+4. En la service account → pestaña **Claves → Agregar clave → JSON** (se descarga).
+5. Del JSON copia:
+   - `client_email` → `GOOGLE_SERVICE_ACCOUNT_EMAIL`
+   - `private_key` → `GOOGLE_PRIVATE_KEY`
 
 ### 2. Crear el Google Spreadsheet
 
-1. Ve a [sheets.google.com](https://sheets.google.com) y crea un nuevo spreadsheet (nombre libre, ej: `Panini 2026`)
-2. Renombra la **Hoja1** a `catalogo`
-3. Agrega una segunda hoja y nómbrala `coleccion`
-4. Deja ambas hojas **completamente vacías** — el endpoint `/api/init` las llena automáticamente
-5. Copia el ID de la URL: `https://docs.google.com/spreadsheets/d/**ESTE_ID**/edit`
-6. **Comparte** el spreadsheet con el `client_email` de la service account con permisos de **Editor**
+1. Crea un spreadsheet nuevo en [sheets.google.com](https://sheets.google.com).
+2. Renombra **Hoja1** → `catalogo`.
+3. Agrega una segunda hoja → `coleccion`.
+4. Deja ambas hojas vacías (el endpoint `/api/init` las llena).
+5. Del URL `https://docs.google.com/spreadsheets/d/__ID__/edit` copia el ID.
+6. **Compárte** el spreadsheet con el `client_email` con permisos de **Editor**.
 
 ### 3. Variables de entorno
-
-Copia `.env.example` a `.env` y completa los valores:
 
 ```bash
 cp .env.example .env
@@ -38,18 +98,18 @@ GOOGLE_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----\
 GOOGLE_SPREADSHEET_ID=1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgVE2upms
 ```
 
-> **Importante:** La `GOOGLE_PRIVATE_KEY` debe estar entre comillas dobles y con los saltos de línea como `\n`.
+> ⚠️ `GOOGLE_PRIVATE_KEY` va entre comillas dobles y con `\n` literales (no saltos de línea reales).
 
 ### 4. Instalar y correr
 
 ```bash
 pnpm install
-pnpm dev
+pnpm dev          # http://localhost:3000
 ```
 
-### 5. Inicializar Google Sheets (solo la primera vez)
+### 5. Inicializar Sheets (solo la primera vez)
 
-Con el servidor corriendo, ejecuta este comando para cargar las 993 láminas en Google Sheets:
+Con el servidor corriendo:
 
 ```bash
 curl -X POST http://localhost:3000/api/init
@@ -57,20 +117,21 @@ curl -X POST http://localhost:3000/api/init
 
 Respuesta esperada: `{"ok":true,"total":993}`
 
-Esto escribe los headers y datos en las hojas `catalogo` (993 láminas) y `coleccion` (todas en FALSE/0). **Solo se necesita hacer una vez.**
+Esto rellena `catalogo` con las 993 láminas y `coleccion` con todas en FALSE/0.
 
-## Uso
+---
 
-- **Click en una lámina** → marca como "tengo" (verde)
-- **Botones +/-** → registra cuántas repetidas tienes (naranja)
-- **Filtro por sección** → muestra solo el país/categoría seleccionada
-- **Toggle Grid/Tabla** → cambia la vista
-- **Exportar faltantes** → descarga CSV con láminas que no tienes
-- **Exportar repetidas** → descarga CSV con láminas con repetidas > 0
-
-## Desarrollo
+## 📦 Scripts
 
 ```bash
-pnpm dev      # servidor en http://localhost:3000
-pnpm build    # build de producción
-pnpm preview  # preview del build
+pnpm dev          # dev server
+pnpm build        # build de producción
+pnpm preview      # previsualizar build
+pnpm generate     # generación estática
+```
+
+---
+
+## 📱 Instalar como PWA
+
+Abre la app en móvil → menú del navegador → **"Añadir a pantalla de inicio"**. Funciona offline con la última versión cacheada.
