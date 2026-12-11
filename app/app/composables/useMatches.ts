@@ -1,4 +1,4 @@
-import type { WorldCupMatch } from '~/server/api/matches.get'
+import type { WorldCupMatch } from '~~/server/api/matches.get'
 import { SECTION_TO_TEAM, TEAM_TO_SECTION } from '~/utils/sectionTeamMap'
 
 export { type WorldCupMatch }
@@ -50,19 +50,34 @@ export const useMatches = () => {
     loading.value = true
     try {
       matches.value = await $fetch<WorldCupMatch[]>('/api/matches')
+    } catch {
+      matches.value = []
     } finally {
       loading.value = false
     }
   }
 
+  // El timestamp viene en UTC pero sin sufijo 'Z'; lo añadimos para que se parsee como UTC
+  // y luego formateamos siempre en hora de Colombia (UTC-5), sin depender de la zona del cliente.
+  function toUtcDate(timestamp: string): Date {
+    return new Date(/[zZ]|[+-]\d{2}:?\d{2}$/.test(timestamp) ? timestamp : `${timestamp}Z`)
+  }
+
   function formatMatchDate(timestamp: string): string {
-    const date = new Date(timestamp)
-    return date.toLocaleDateString('es-CO', { day: '2-digit', month: 'short' })
+    return toUtcDate(timestamp).toLocaleDateString('es-CO', {
+      day: '2-digit',
+      month: 'short',
+      timeZone: 'America/Bogota',
+    })
   }
 
   function formatMatchTime(timestamp: string): string {
-    const date = new Date(timestamp)
-    return date.toLocaleTimeString('es-CO', { hour: '2-digit', minute: '2-digit', hour12: true })
+    return toUtcDate(timestamp).toLocaleTimeString('es-CO', {
+      hour: '2-digit',
+      minute: '2-digit',
+      hour12: true,
+      timeZone: 'America/Bogota',
+    })
   }
 
   return { matches, loading, upcoming, finished, teamBadgeMap, sectionBadgeMap, fetchMatches, formatMatchDate, formatMatchTime }

@@ -7,6 +7,8 @@ export default defineNuxtConfig({
     googleServiceAccountEmail: process.env.GOOGLE_SERVICE_ACCOUNT_EMAIL,
     googlePrivateKey: process.env.GOOGLE_PRIVATE_KEY,
     googleSpreadsheetId: process.env.GOOGLE_SPREADSHEET_ID,
+    // Clave de prueba pública de thesportsdb; la «3» fue deshabilitada
+    sportsdbApiKey: process.env.SPORTSDB_API_KEY || '123',
   },
   pwa: {
     registerType: 'autoUpdate',
