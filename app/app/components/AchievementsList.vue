@@ -35,7 +35,7 @@ function formatDate(iso: string) {
           :key="a.id"
           class="flex items-center gap-3 rounded-xl border border-indigo-100 dark:border-indigo-800 bg-indigo-50 dark:bg-indigo-900/30 px-4 py-3"
         >
-          <span class="text-2xl">{{ a.icon }}</span>
+          <span class="text-indigo-500 dark:text-indigo-400"><AppIcon :name="a.icon" :size="26" /></span>
           <div class="flex-1 min-w-0">
             <p class="text-sm font-semibold text-indigo-800 dark:text-indigo-300">{{ a.title }}</p>
             <p class="text-xs text-indigo-500 dark:text-indigo-400">{{ a.description }}</p>
@@ -55,7 +55,7 @@ function formatDate(iso: string) {
           class="rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 px-4 py-3"
         >
           <div class="flex items-center gap-3">
-            <span class="text-2xl grayscale opacity-40">{{ a.icon }}</span>
+            <span class="text-gray-400 opacity-50"><AppIcon :name="a.icon" :size="26" /></span>
             <div class="flex-1 min-w-0">
               <p class="text-sm font-semibold text-gray-500 dark:text-gray-400">{{ a.title }}</p>
               <p class="text-xs text-gray-400 dark:text-gray-500">{{ a.description }}</p>

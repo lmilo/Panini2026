@@ -21,7 +21,7 @@ function formatCOP(n: number) {
 
 <template>
   <div class="rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4 space-y-4">
-    <h3 class="text-sm font-bold text-gray-700 dark:text-gray-200">📦 Contador de sobres</h3>
+    <h3 class="text-sm font-bold text-gray-700 dark:text-gray-200"><AppIcon name="package" :size="16" /> Contador de sobres</h3>
 
     <div class="grid grid-cols-2 gap-3">
       <!-- Packs opened -->

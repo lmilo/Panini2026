@@ -28,7 +28,7 @@ function toggleStatus(filter: 'tengo' | 'faltan' | 'repetidas') {
     <header class="sticky top-0 z-10 border-b border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 shadow-sm">
       <div class="mx-auto max-w-screen-xl px-4 py-3 flex items-center justify-between gap-4 flex-wrap">
         <div class="flex items-center gap-3">
-          <span class="text-2xl">⚽</span>
+          <span class="text-emerald-600 dark:text-emerald-400"><AppIcon name="ball" :size="28" /></span>
           <h1 class="text-lg font-bold text-gray-800 dark:text-gray-100">Panini FIFA World Cup 2026</h1>
         </div>
 
@@ -39,7 +39,7 @@ function toggleStatus(filter: 'tengo' | 'faltan' | 'repetidas') {
             :title="dark ? 'Modo claro' : 'Modo oscuro'"
             @click="toggleDark"
           >
-            {{ dark ? '☀️' : '🌙' }}
+            <AppIcon :name="dark ? 'sun' : 'moon'" :size="16" />
           </button>
 
           <!-- Bulk import button -->
@@ -47,7 +47,7 @@ function toggleStatus(filter: 'tengo' | 'faltan' | 'repetidas') {
             class="flex items-center gap-1 rounded-lg border border-teal-200 bg-teal-50 dark:bg-teal-900/30 dark:border-teal-700 px-3 py-1.5 text-xs font-semibold text-teal-700 dark:text-teal-300 hover:bg-teal-100 dark:hover:bg-teal-900/50 transition-colors"
             @click="showBulkImport = true"
           >
-            📥 Importar
+            <AppIcon name="import" :size="15" /> Importar
           </button>
 
           <!-- Achievements button -->
@@ -55,7 +55,7 @@ function toggleStatus(filter: 'tengo' | 'faltan' | 'repetidas') {
             class="flex items-center gap-1.5 rounded-lg border border-indigo-200 bg-indigo-50 dark:bg-indigo-900/30 dark:border-indigo-700 px-3 py-1.5 text-xs font-semibold text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-900/50 transition-colors"
             @click="showAchievements = !showAchievements"
           >
-            🏆 <span>Logros</span>
+            <AppIcon name="trophy" :size="15" /> <span>Logros</span>
             <span class="rounded-full bg-indigo-200 dark:bg-indigo-700 px-1.5 py-0.5 text-xs font-bold text-indigo-800 dark:text-indigo-200">
               {{ achievementsStore.unlockedCount }}/{{ achievementsStore.totalCount }}
             </span>
@@ -90,7 +90,7 @@ function toggleStatus(filter: 'tengo' | 'faltan' | 'repetidas') {
           @click="toggleStatus('tengo')"
         >
           <div class="text-2xl font-bold text-green-700 dark:text-green-400">{{ stats.tengo }}</div>
-          <div class="text-xs text-green-600 dark:text-green-500 mt-0.5">Tengo {{ statusFilter === 'tengo' ? '✓' : '' }}</div>
+          <div class="text-xs text-green-600 dark:text-green-500 mt-0.5">Tengo <AppIcon v-if="statusFilter === 'tengo'" name="check" :size="11" /></div>
         </button>
         <button
           class="rounded-xl border p-4 text-center shadow-sm transition-all"
@@ -98,7 +98,7 @@ function toggleStatus(filter: 'tengo' | 'faltan' | 'repetidas') {
           @click="toggleStatus('faltan')"
         >
           <div class="text-2xl font-bold text-red-700 dark:text-red-400">{{ stats.faltan }}</div>
-          <div class="text-xs text-red-600 dark:text-red-500 mt-0.5">Faltan {{ statusFilter === 'faltan' ? '✓' : '' }}</div>
+          <div class="text-xs text-red-600 dark:text-red-500 mt-0.5">Faltan <AppIcon v-if="statusFilter === 'faltan'" name="check" :size="11" /></div>
         </button>
         <button
           class="rounded-xl border p-4 text-center shadow-sm transition-all"
@@ -106,7 +106,7 @@ function toggleStatus(filter: 'tengo' | 'faltan' | 'repetidas') {
           @click="toggleStatus('repetidas')"
         >
           <div class="text-2xl font-bold text-orange-700 dark:text-orange-400">{{ stats.repetidas }}</div>
-          <div class="text-xs text-orange-600 dark:text-orange-500 mt-0.5">Repetidas {{ statusFilter === 'repetidas' ? '✓' : '' }}</div>
+          <div class="text-xs text-orange-600 dark:text-orange-500 mt-0.5">Repetidas <AppIcon v-if="statusFilter === 'repetidas'" name="check" :size="11" /></div>
         </button>
       </div>
 
@@ -129,7 +129,7 @@ function toggleStatus(filter: 'tengo' | 'faltan' | 'repetidas') {
 
       <!-- Search -->
       <div class="relative">
-        <span class="absolute inset-y-0 left-3 flex items-center text-gray-400 pointer-events-none">🔍</span>
+        <span class="absolute inset-y-0 left-3 flex items-center text-gray-400 pointer-events-none"><AppIcon name="search" :size="16" /></span>
         <input
           v-model="searchQuery"
           type="text"
@@ -139,8 +139,9 @@ function toggleStatus(filter: 'tengo' | 'faltan' | 'repetidas') {
         <button
           v-if="searchQuery"
           class="absolute inset-y-0 right-3 flex items-center text-gray-400 hover:text-gray-600 dark:hover:text-gray-200"
+          aria-label="Limpiar búsqueda"
           @click="searchQuery = ''"
-        >✕</button>
+        ><AppIcon name="x" :size="16" /></button>
       </div>
 
       <!-- Controls row -->
@@ -191,8 +192,9 @@ function toggleStatus(filter: 'tengo' | 'faltan' | 'repetidas') {
       >
         <button
           class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 text-lg"
+          aria-label="Cerrar logros"
           @click="showAchievements = false"
-        >✕</button>
+        ><AppIcon name="x" :size="20" /></button>
         <AchievementsList />
       </div>
     </Transition>

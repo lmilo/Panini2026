@@ -77,11 +77,12 @@ function confirmUnmark() {
       <button
         class="rounded px-1.5 py-0.5 text-[10px] font-bold bg-red-100 dark:bg-red-900 text-red-700 dark:text-red-300 hover:bg-red-200"
         @click="confirmUnmark"
-      >✓ Sí</button>
+      ><AppIcon name="check" :size="11" /> Sí</button>
       <button
         class="rounded px-1.5 py-0.5 text-[10px] font-bold bg-gray-100 dark:bg-gray-600 text-gray-600 dark:text-gray-300 hover:bg-gray-200"
+        aria-label="Cancelar"
         @click="confirming = false"
-      >✕</button>
+      ><AppIcon name="x" :size="11" /></button>
     </div>
   </div>
 </template>

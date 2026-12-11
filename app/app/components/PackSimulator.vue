@@ -34,10 +34,10 @@ const pct = computed(() =>
 
 <template>
   <div class="rounded-xl border border-purple-200 dark:border-purple-800 bg-white dark:bg-gray-800 p-4 space-y-3">
-    <h3 class="text-sm font-bold text-gray-700 dark:text-gray-200">🎲 Simulador de probabilidades</h3>
+    <h3 class="text-sm font-bold text-gray-700 dark:text-gray-200"><AppIcon name="dice" :size="16" /> Simulador de probabilidades</h3>
 
     <div v-if="stats.tengo >= TOTAL" class="text-center py-4">
-      <p class="text-2xl">👑</p>
+      <p class="text-amber-500"><AppIcon name="crown" :size="32" /></p>
       <p class="text-sm font-bold text-green-600">¡Álbum completado!</p>
     </div>
 

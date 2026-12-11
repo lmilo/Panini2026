@@ -26,13 +26,13 @@ watch(() => store.pendingToast, (toast) => {
       v-if="store.pendingToast"
       class="fixed bottom-6 right-6 z-50 flex items-center gap-3 rounded-2xl border border-indigo-200 dark:border-indigo-700 bg-white dark:bg-gray-800 px-5 py-4 shadow-xl max-w-xs"
     >
-      <span class="text-3xl">{{ store.pendingToast.icon }}</span>
+      <span class="text-indigo-500 dark:text-indigo-400"><AppIcon :name="store.pendingToast.icon" :size="32" /></span>
       <div class="flex-1 min-w-0">
         <p class="text-xs font-bold text-indigo-500 dark:text-indigo-400 uppercase tracking-wide">¡Logro desbloqueado!</p>
         <p class="text-sm font-bold text-gray-800 dark:text-gray-100">{{ store.pendingToast.title }}</p>
         <p class="text-xs text-gray-500 dark:text-gray-400">{{ store.pendingToast.description }}</p>
       </div>
-      <button class="text-gray-300 dark:text-gray-600 hover:text-gray-500 dark:hover:text-gray-300 ml-1" @click="store.clearToast">✕</button>
+      <button class="text-gray-300 dark:text-gray-600 hover:text-gray-500 dark:hover:text-gray-300 ml-1" aria-label="Cerrar" @click="store.clearToast"><AppIcon name="x" :size="16" /></button>
     </div>
   </Transition>
 </template>

@@ -46,7 +46,7 @@ function reset() {
     <div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50" @click.self="emit('close')">
       <div class="w-full max-w-lg rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 shadow-xl p-5 space-y-4">
         <div class="flex items-center justify-between">
-          <h3 class="font-bold text-gray-800 dark:text-gray-100">📥 Importación masiva</h3>
+          <h3 class="font-bold text-gray-800 dark:text-gray-100"><AppIcon name="import" :size="18" /> Importación masiva</h3>
           <button class="text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 text-xl leading-none" @click="emit('close')">×</button>
         </div>
 
@@ -91,7 +91,7 @@ function reset() {
 
         <template v-else>
           <div class="text-center space-y-2 py-4">
-            <p class="text-3xl">✅</p>
+            <p class="text-green-600"><AppIcon name="check-circle" :size="40" /></p>
             <p class="font-bold text-gray-800 dark:text-gray-100">
               {{ result.marked.length }} láminas marcadas
             </p>
