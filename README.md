@@ -97,7 +97,7 @@ El repositorio trae `netlify.toml` listo para la demo: base `app`, comando `pnpm
 
 ## Datos
 
-Los dos JSON de la raíz son datos de hechos: códigos de lámina, nombres de jugadores y selecciones. Se transcribieron del listado público del álbum. Las banderas y escudos de la franja de partidos se cargan en línea desde TheSportsDB y no están en este repositorio.
+Los dos JSON de la raíz son datos de hechos: códigos de lámina, nombres de jugadores y selecciones. Salen del checklist oficial del álbum. Las banderas y escudos de la franja de partidos se cargan en línea desde TheSportsDB y no están en este repositorio.
 
 ## Licencia
 
