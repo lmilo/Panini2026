@@ -1,4 +1,4 @@
-import type { StickerWithStatus } from '~/composables/useAlbum'
+import type { StickerWithStatus } from '~/utils/albumLogic'
 
 export const useAchievementEvents = () => {
   const store = useAchievementsStore()

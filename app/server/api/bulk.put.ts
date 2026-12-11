@@ -40,7 +40,7 @@ export default defineEventHandler(async (event: H3Event) => {
     }
     // Row 0 = header "id", row 1+ = data. rowIndex+1 is 1-based sheet row.
     const sheetRow = rowIndex + 1
-    updateData.push({ range: `coleccion!B${sheetRow}`, values: [['1']] })
+    updateData.push({ range: `coleccion!B${sheetRow}`, values: [['TRUE']] })
     marked.push(id)
   }
 

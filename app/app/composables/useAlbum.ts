@@ -1,15 +1,9 @@
-export interface StickerWithStatus {
-  id: string
-  seccion: string
-  descripcion: string
-  tengo: boolean
-  repetidas: number
-}
+import { computeStats, filterStickers, type StatusFilter, type StickerWithStatus } from '~/utils/albumLogic'
 
 export type ViewMode = 'grid' | 'table'
-export type StatusFilter = 'all' | 'tengo' | 'faltan' | 'repetidas'
 
 export const useAlbum = () => {
+  const storage = useAlbumStorage()
   const stickers = useState<StickerWithStatus[]>('album:stickers', () => [])
   const loading = useState<boolean>('album:loading', () => false)
   const activeSection = useState<string>('album:section', () => 'Todas')
@@ -22,79 +16,54 @@ export const useAlbum = () => {
     return ['Todas', ...unique]
   })
 
-  const filteredStickers = computed(() => {
-    let result = stickers.value
+  const filteredStickers = computed(() =>
+    filterStickers(stickers.value, {
+      section: activeSection.value,
+      query: searchQuery.value,
+      status: statusFilter.value,
+    }),
+  )
 
-    if (activeSection.value !== 'Todas')
-      result = result.filter(s => s.seccion === activeSection.value)
-
-    if (searchQuery.value.trim()) {
-      const q = searchQuery.value.trim().toLowerCase()
-      result = result.filter(s =>
-        s.descripcion.toLowerCase().includes(q) || s.id.toLowerCase().includes(q)
-      )
-    }
-
-    if (statusFilter.value === 'tengo') result = result.filter(s => s.tengo)
-    else if (statusFilter.value === 'faltan') result = result.filter(s => !s.tengo)
-    else if (statusFilter.value === 'repetidas') result = result.filter(s => s.repetidas > 0)
-
-    return result
-  })
-
-  const stats = computed(() => {
-    const total = stickers.value.length
-    const tengo = stickers.value.filter(s => s.tengo).length
-    const faltan = total - tengo
-    const repetidas = stickers.value.reduce((acc, s) => acc + s.repetidas, 0)
-    return { total, tengo, faltan, repetidas }
-  })
+  const stats = computed(() => computeStats(stickers.value))
 
   async function fetchStickers() {
     loading.value = true
     try {
-      stickers.value = await $fetch<StickerWithStatus[]>('/api/stickers')
+      stickers.value = await storage.load()
     }
     finally {
       loading.value = false
     }
   }
 
+  // Actualización optimista con vuelta atrás si el almacenamiento falla
+  async function persist(sticker: StickerWithStatus, next: { tengo: boolean; repetidas: number }) {
+    const prev = { tengo: sticker.tengo, repetidas: sticker.repetidas }
+    Object.assign(sticker, next)
+    try {
+      await storage.setSticker(sticker.id, next.tengo, next.repetidas)
+    }
+    catch (err) {
+      Object.assign(sticker, prev)
+      throw err
+    }
+  }
+
   async function toggleTengo(id: string) {
     const sticker = stickers.value.find(s => s.id === id)
     if (!sticker) return
-
-    // Optimistic update
-    sticker.tengo = !sticker.tengo
-    if (!sticker.tengo) sticker.repetidas = 0
-
-    await $fetch('/api/sticker', {
-      method: 'PUT',
-      body: { id, tengo: sticker.tengo, repetidas: sticker.repetidas },
-    })
+    const tengo = !sticker.tengo
+    await persist(sticker, { tengo, repetidas: tengo ? sticker.repetidas : 0 })
   }
 
   async function updateRepetidas(id: string, cantidad: number) {
     const sticker = stickers.value.find(s => s.id === id)
     if (!sticker) return
-
-    const value = Math.max(0, cantidad)
-
-    // Optimistic update
-    sticker.repetidas = value
-
-    await $fetch('/api/sticker', {
-      method: 'PUT',
-      body: { id, tengo: sticker.tengo, repetidas: value },
-    })
+    await persist(sticker, { tengo: sticker.tengo, repetidas: Math.max(0, cantidad) })
   }
 
   async function bulkMark(ids: string[]): Promise<{ marked: string[]; notFound: string[] }> {
-    const result = await $fetch<{ ok: boolean; marked: string[]; notFound: string[] }>('/api/bulk', {
-      method: 'PUT',
-      body: { ids },
-    })
-    // Update local state
+    const result = await storage.bulkMark(ids)
     for (const id of result.marked) {
       const sticker = stickers.value.find(s => s.id === id)
       if (sticker) sticker.tengo = true
@@ -103,8 +72,8 @@ export const useAlbum = () => {
   }
 
   async function exportCSV(type: 'missing' | 'duplicates') {
-    const response = await $fetch<string>(`/api/export?type=${type}`)
-    const blob = new Blob([response], { type: 'text/csv;charset=utf-8;' })
+    const csv = await storage.exportCsv(type)
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' })
     const url = URL.createObjectURL(blob)
     const link = document.createElement('a')
     link.href = url

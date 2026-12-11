@@ -24,3 +24,6 @@ Thumbs.db
 
 # Runbook local de la skill napkin, no compartir
 .claude/napkin.md
+
+# Capturas de Playwright MCP
+.playwright-mcp/

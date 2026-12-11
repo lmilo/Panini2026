@@ -56,7 +56,7 @@ export async function getCollection(): Promise<CollectionEntry[]> {
   const rows = response.data.values ?? []
   return rows.map(([id, tengo, repetidas]) => ({
     id,
-    tengo: tengo === 'TRUE',
+    tengo: tengo === 'TRUE' || tengo === '1', // '1' lo escribían versiones antiguas de /api/bulk
     repetidas: parseInt(repetidas ?? '0', 10),
   }))
 }

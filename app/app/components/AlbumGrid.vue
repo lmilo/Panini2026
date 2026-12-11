@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { StickerWithStatus } from '~/composables/useAlbum'
+import type { StickerWithStatus } from '~/utils/albumLogic'
 
 const props = defineProps<{
   stickers: StickerWithStatus[]

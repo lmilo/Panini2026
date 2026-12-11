@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia'
-import type { StickerWithStatus } from '~/composables/useAlbum'
+import type { StickerWithStatus } from '~/utils/albumLogic'
 import type { Achievement, AchievementDefinition, AchievementState } from '~/types/achievement'
 
 const DEFINITIONS: AchievementDefinition[] = [

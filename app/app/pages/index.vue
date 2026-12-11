@@ -7,7 +7,15 @@ const showAchievements = ref(false)
 const showBulkImport = ref(false)
 
 useAchievementEvents()
-await Promise.all([fetchStickers(), fetchMatches()])
+// Modo local: la colección vive en localStorage, así que se carga ya montado
+// (el HTML del servidor sale vacío y coincide con el primer render del cliente).
+if (useRuntimeConfig().public.storage === 'local') {
+  onMounted(fetchStickers)
+  await fetchMatches()
+}
+else {
+  await Promise.all([fetchStickers(), fetchMatches()])
+}
 
 function toggleStatus(filter: 'tengo' | 'faltan' | 'repetidas') {
   statusFilter.value = statusFilter.value === filter ? 'all' : filter
