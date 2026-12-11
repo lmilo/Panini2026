@@ -46,11 +46,13 @@ export default defineEventHandler(async (event) => {
   // Update catalogo rows where seccion matches old codes
   const catUpdates: { range: string; values: string[][] }[] = []
   for (let i = 1; i < catRows.length; i++) {
-    const [id, seccion] = catRows[i]
+    const row = catRows[i]
+    if (!row) continue
+    const seccion = String(row[1])
     if (oldCodes.includes(seccion)) {
       catUpdates.push({
         range: `catalogo!B${i + 1}`,
-        values: [[body.renames[seccion]]],
+        values: [[body.renames[seccion] ?? seccion]],
       })
       migratedCount++
     }

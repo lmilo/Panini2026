@@ -48,7 +48,7 @@ function getMaxStreak(): number {
     if (dates.length === 0) return 0
     let max = 1, current = 1
     for (let i = 1; i < dates.length; i++) {
-      const diff = (new Date(dates[i]).getTime() - new Date(dates[i - 1]).getTime()) / 86400000
+      const diff = (new Date(dates[i]!).getTime() - new Date(dates[i - 1]!).getTime()) / 86400000
       current = diff === 1 ? current + 1 : 1
       max = Math.max(max, current)
     }
