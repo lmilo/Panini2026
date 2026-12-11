@@ -1,0 +1,8 @@
+# Demo pública: almacenamiento en el navegador, sin credenciales de Google.
+[build]
+  base = "app"
+  command = "pnpm build"
+
+[build.environment]
+  NODE_VERSION = "24"
+  NUXT_PUBLIC_STORAGE = "local"
