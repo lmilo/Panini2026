@@ -29,8 +29,8 @@ La demo corre en **modo local**: tus marcas se guardan en el navegador (`localSt
 Necesitas Node 22 o superior y [pnpm](https://pnpm.io).
 
 ```bash
-git clone https://github.com/lmilo/Panini2026.git
-cd Panini2026/app
+git clone https://github.com/lmilo/album-mundial-2026.git
+cd album-mundial-2026/app
 pnpm install
 pnpm dev          # http://localhost:3000, en modo local, sin credenciales
 ```
