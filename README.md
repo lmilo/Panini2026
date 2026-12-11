@@ -18,7 +18,7 @@ Tracker personal y de código abierto para llevar la cuenta de las **993 lámina
 
 ## Demo
 
-**Demo en línea:** _pendiente de publicar_ (ver [Despliegue](#despliegue)).
+**Demo en línea:** https://album-mundial-2026-lmilo.netlify.app
 
 La demo corre en **modo local**: tus marcas se guardan en el navegador (`localStorage`), no hay cuenta ni servidor de datos. En un servicio gratuito el primer acceso puede tardar unos segundos.
 
