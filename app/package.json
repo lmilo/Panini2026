@@ -12,19 +12,19 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@pinia/nuxt": "^0.11.3",
-    "googleapis": "^171.4.0",
+    "@pinia/nuxt": "^1.0.3",
+    "googleapis": "^191.0.0",
     "nuxt": "^4.7.1",
     "papaparse": "^5.7.1",
-    "pinia": "^3.0.4",
+    "pinia": "^4.1.0",
     "vue": "^3.5.47",
     "vue-router": "^5.6.1"
   },
   "devDependencies": {
     "@nuxtjs/tailwindcss": "^6.14.0",
     "@types/papaparse": "^5.5.2",
-    "@vite-pwa/nuxt": "^1.1.1",
-    "typescript": "~5.9.3",
+    "@vite-pwa/nuxt": "^2.0.5",
+    "typescript": "~7.0.2",
     "vitest": "^5.1.2",
     "vue-tsc": "^3.4.1"
   }
